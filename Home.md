@@ -6,8 +6,20 @@ Furthermore we have the first proposed draft of the [mb:record-entity](https://g
 
 A list of [Helpful links](http://www.listnerd.com/list/best-life-science-sparql-endpoint-off-all-time) has also been added.
 
+**Resources we intend to interlink**
 
-General Workflow for creating linked Data resources: (add subheaders)
+MassBank: Own dump
+
+Metabologhts:
+
+Chebi: Accessible via NCBO SPARQL endpoint(<http://bioportal.bioontology.org/ontologies/47013> or Bio2RDF ?
+
+...
+
+
+
+
+**General Workflow for creating linked Data resources:** (add subheaders)
 
 Define Use case: Determines scope
 
