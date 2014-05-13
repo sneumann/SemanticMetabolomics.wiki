@@ -8,11 +8,11 @@ A list of [Helpful links](http://www.listnerd.com/list/best-life-science-sparql-
 
 **Resources we intend to interlink**
 
-MassBank: Own dump
+1. MassBank: Own dump
 
-Metabologhts:
+1. Metabolights:
 
-Chebi: Accessible via NCBO SPARQL endpoint(<http://bioportal.bioontology.org/ontologies/47013> or Bio2RDF ?
+1. Chebi: Accessible via NCBO SPARQL endpoint(<http://bioportal.bioontology.org/ontologies/47013> or Bio2RDF ?
 
 ...
 
@@ -25,3 +25,7 @@ Define Use case: Determines scope
 
 Define Competency Questions
 ...
+
+
+**Literature References:**
+ ... add
