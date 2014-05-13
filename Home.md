@@ -8,6 +8,8 @@ A list of [Helpful links](http://www.listnerd.com/list/best-life-science-sparql-
 
 
 General Workflow for creating linked Data resources: (add subheaders)
+
 Define Use case: Determines scope
+
 Define Competency Questions
 ...
