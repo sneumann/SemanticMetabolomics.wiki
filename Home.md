@@ -12,7 +12,7 @@ A list of [Helpful links](http://www.listnerd.com/list/best-life-science-sparql-
 
 1. Metabolights:
 
-1. Chebi: Accessible via NCBO SPARQL endpoint(<http://bioportal.bioontology.org/ontologies/47013> or Bio2RDF ?
+1. Chebi: Accessible via NCBO SPARQL endpoint(on http://sparql.bioontology.org/ it is <http://bioportal.bioontology.org/ontologies/47013>) or Bio2RDF ?
 
 ...
 
