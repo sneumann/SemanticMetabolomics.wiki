@@ -29,3 +29,8 @@ Define Competency Questions
 
 **Literature References:**
  ... add
+
+**Export Github Wiki as PDF / Latex / OpenOffice**
+
+  http://stackoverflow.com/questions/18759738/effortless-export-from-github-wiki
+
