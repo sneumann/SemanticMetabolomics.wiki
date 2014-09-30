@@ -18,7 +18,12 @@ Contents:
       </li>
     </ol>
   </li>
-</ol>1. [Core model](https://github.com/sneumann/SemanticMetabolomics/wiki#core-model)
+</ol>
+1. [Core model](https://github.com/sneumann/SemanticMetabolomics/wiki#core-model)
+  1. [MassBank](https://github.com/sneumann/SemanticMetabolomics/wiki#massbank)
+  1. [Metabolights](https://github.com/sneumann/SemanticMetabolomics/wiki#metabolights)
+  1. [Chebi](https://github.com/sneumann/SemanticMetabolomics/wiki#chebi)
+2. [Supplemental material](https://github.com/sneumann/SemanticMetabolomics/wiki#supplemental-material)
 
 ###Scope of this wiki
 This wiki captures the basic setup for a prototypic RDF resource mirroring essential MassBank data along the Semantic Web and LOD data paradigm. First focusing on mass spectrometry use cases, it can later serve as a test case for wider i.e. COSMOS efforts towards a semantic web of metabolomics data resources. The production version hence later needs to be reimplemented in a more decentralized way and will be expandede.g. to fulfill the requirements of the NMR world as well, i.e. by linking to HMDB data.
@@ -29,11 +34,18 @@ We here describe an initial experimental RDF dump of Massbank core data. It was 
 ###Core model
 
 In concept, this project consists mainly of three parts:
+
 1. The RDFication of MassBank
 2. The RDFication of Metabolights
-3. The interlinking of the aforementioned resources using Chebi
+3. The interlinking of the aforementioned resources using Bio2RDF Chebi
 
+####MassBank
 
+For a current state of MassBank interlinking, visit the [RDF MassBank](https://github.com/sneumann/SemanticMetabolomics/wiki/RDF-MassBank) wikipage.
+
+####Metabolights
+
+####Chebi
 
 ###Supplemental material
 
