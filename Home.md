@@ -19,7 +19,6 @@ Contents:
     </ol>
   </li>
 </ol>
-
 1. [Core model](https://github.com/sneumann/SemanticMetabolomics/wiki#core-model)
 
 ###Scope of this wiki
