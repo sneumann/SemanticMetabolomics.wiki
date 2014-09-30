@@ -33,11 +33,12 @@ We here describe an initial experimental RDF dump of Massbank core data. It was 
 
 ##Core model
 
-In concept, this project consists mainly of three parts:
+In concept, this project consists mainly of four parts:
 
 1. The RDFication of MassBank
 2. The RDFication of Metabolights
 3. The interlinking of the aforementioned resources using Bio2RDF Chebi
+4. Setting up a SPARQL-Endpoint using [Virtuoso](http://virtuoso.openlinksw.com/)
 
 ####MassBank
 
