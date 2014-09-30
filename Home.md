@@ -94,7 +94,8 @@ VAPOUR: http://validator.linkeddata.org/vapour
 Checks whether semantic web data is correctly published according to the current best practices, as defined by the Linked Data principles, the Best Practice Recipes and the Cool URIs. 
 
 ####Literature References:
-http://tomheath.com/papers/bizer-heath-berners-lee-ijswis-linked-data.pdf 
+http://tomheath.com/papers/bizer-heath-berners-lee-ijswis-linked-data.pdf
+
 Erwin Folmer, Paul Oude Luttighuis and Jos van Hillegersberg: [Do semantic standards lack quality? A survey among 34 semantic standards.](http://link.springer.com/article/10.1007%2Fs12525-011-0058-y) Electronic Markets. Volume 21, Number 2 (2011), 99-111. DOI: 10.1007/s12525-011-0058-y.
 
 ##Export Github Wiki as PDF / Latex / OpenOffice**
