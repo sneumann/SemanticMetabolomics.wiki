@@ -23,6 +23,7 @@ Contents:
   1. [MassBank](https://github.com/sneumann/SemanticMetabolomics/wiki#massbank)
   1. [Metabolights](https://github.com/sneumann/SemanticMetabolomics/wiki#metabolights)
   1. [Chebi](https://github.com/sneumann/SemanticMetabolomics/wiki#chebi)
+  1. [SPARQL-Endpoint](https://github.com/sneumann/SemanticMetabolomics/wiki#sparql-endpoint)
 2. [Supplemental material](https://github.com/sneumann/SemanticMetabolomics/wiki#supplemental-material)
 
 ##Scope of this wiki
@@ -47,6 +48,9 @@ For a current state of MassBank interlinking, visit the [RDF MassBank](https://g
 ####Metabolights
 
 ####Chebi
+
+####SPARQL-Endpoint
+
 
 ##Supplemental material
 
