@@ -4,12 +4,15 @@ Welcome to the wiki!
 
 This wiki is a hub containing supplemental information about the mass spectrometry ontology mbco, which currently contains a proof-of-concept RDFication of MassBank records.
 
-https://github.com/sneumann/SemanticMetabolomics/wiki#Scope-of-this-wiki
+Contents:
+
+1. [Scope of this wiki](https://github.com/sneumann/SemanticMetabolomics/wiki#scope-of-this-wiki)
+1.1. [Overall set up]
 
 ###Scope of this wiki
 This wiki captures the basic setup for a prototypic RDF resource mirroring essential MassBank data along the Semantic Web and LOD data paradigm. First focusing on mass spectrometry use cases, it can later serve as a test case for wider i.e. COSMOS efforts towards a semantic web of metabolomics data resources. The production version hence later needs to be reimplemented in a more decentralized way and will be expandede.g. to fulfill the requirements of the NMR world as well, i.e. by linking to HMDB data.
 
-####Overall set up
+####Overall set-up
 We here describe an initial experimental RDF dump of Massbank core data. It was generated in a centralized local approach via makefiles that autoconvert selected MassBank parts into one large RDF triple store. Semantic Web best practices were followed along the sources provided below. We were in particular guided by the Bio2RDF community and the RDF resources available at the EBI
 
 ###Supplemental material
