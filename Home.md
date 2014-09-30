@@ -41,7 +41,7 @@ In concept, this project consists mainly of three parts:
 
 ####MassBank
 
-For a current state of MassBank interlinking, visit the [RDF MassBank](https://github.com/sneumann/SemanticMetabolomics/wiki/RDF-MassBank) wikipage.
+For a current state of MassBank interlinking, visit the [RDF MassBank](https://github.com/sneumann/SemanticMetabolomics/wiki/RDF-MassBank-Resource-Module) wikipage.
 
 ####Metabolights
 
