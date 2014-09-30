@@ -55,7 +55,8 @@ When this is done we will add more information.
 ####Chebi
 
 ####SPARQL-Endpoint
-The SPARQL-Endpoint 
+As the SPARQL-Endpoint depends on data, this will be expanded greatly.
+The current idea is to create a simplified query interface with examples, like the [Chembl-Endpoint](https://www.ebi.ac.uk/rdf/services/chembl/sparql)
 
 ##Generalized workflow of creating an rdf Resource
 Abstracted (general) workflow for creating linked Data resources: (add subheaders, make it a conditional graph?)
