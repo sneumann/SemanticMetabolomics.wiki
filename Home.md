@@ -53,6 +53,7 @@ The RDFication of Metabolights is in an advanced state and will be added to the 
 When this is done we will add more information.
 
 ####Chebi
+As Chebi is used as an interlinking tool, the first requirement would be to have data samples of databases to interlink - meaning, that this (like Metabolights) will be added shortly.
 
 ####SPARQL-Endpoint
 As the SPARQL-Endpoint depends on data, this will be expanded greatly.
