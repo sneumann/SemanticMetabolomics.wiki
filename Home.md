@@ -24,7 +24,7 @@ Contents:
   1. [Metabolights](https://github.com/sneumann/SemanticMetabolomics/wiki#metabolights)
   1. [Chebi](https://github.com/sneumann/SemanticMetabolomics/wiki#chebi)
   1. [SPARQL-Endpoint](https://github.com/sneumann/SemanticMetabolomics/wiki#sparql-endpoint)
-2. [Generalized Workflow of creating an rdf-Resource]
+2. [Generalized Workflow of creating an rdf-Resource] (https://github.com/sneumann/SemanticMetabolomics/wiki#generalized-workflow-of-creating-an-rdf-resource)
 3. [Supplemental material](https://github.com/sneumann/SemanticMetabolomics/wiki#supplemental-material)
   1. [Links and Tools](https://github.com/sneumann/SemanticMetabolomics/wiki#links-and-tools)
 
