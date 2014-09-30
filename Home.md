@@ -50,7 +50,7 @@ For a current state of MassBank interlinking, visit the [RDF MassBank](https://g
 ####Metabolights
 
 The RDFication of Metabolights is in an advanced state and will be added to the internal SPARQL-Endpoint in the course of the next week (proof-of-concept data sample)
-When this is done we will 
+When this is done we will add more information.
 
 ####Chebi
 
