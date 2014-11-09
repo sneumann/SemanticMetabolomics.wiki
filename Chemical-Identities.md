@@ -27,6 +27,8 @@ Well, this page represents a conclusion of the different documentations of Chebi
 ## Chembl
 
 The whole documentation is available at: https://www.ebi.ac.uk/rdf/documentation/chembl   
-The Chembl semantic web resource is hosted and developed by EBI.
+The Chembl semantic web resource is hosted and developed by EBI.   
 Downloadable Version at ftp://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBL-RDF/
 ![](https://raw.githubusercontent.com/culpinnis/SemanticMetabolomics/master/Stuff/chembl_18_rdf_summary.png)
+![](https://raw.githubusercontent.com/culpinnis/SemanticMetabolomics/master/Stuff/chembl_substance.png)
+![](https://raw.githubusercontent.com/culpinnis/SemanticMetabolomics/master/Stuff/protege_chembl.png)
