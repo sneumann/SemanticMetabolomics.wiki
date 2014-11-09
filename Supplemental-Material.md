@@ -43,3 +43,26 @@ Erwin Folmer, Paul Oude Luttighuis and Jos van Hillegersberg: [Do semantic stand
 
   http://stackoverflow.com/questions/18759738/effortless-export-from-github-wiki
 
+We should use a tool named [pandoc](http://johnmacfarlane.net/pandoc/) for this question. Pandoc provides a lot of different text conversions. It is possible to convert github-markdown to:  
+
+`    asciidoc, beamer, context, docbook, docx, dokuwiki, dzslides,`
+    `epub, epub3, fb2, haddock, html, html5, icml, json, latex, man,`
+    `markdown, markdown_github, markdown_mmd, markdown_phpextra,`
+    `markdown_strict, mediawiki, native, odt, opendocument, opml,`
+    `org, pdf*, plain, revealjs, rst, rtf, s5, slideous, slidy,`
+    `texinfo, textile`  
+
+The pdf output is generated with latex. Keeping in mind that it is maybe required to edit the wiki, we should use one of the following outputs:
+* latex
+    * this will not work out of the box: we have to edit the document because the header and so on are missing; there are maybe problems with the input encoding
+* rtf
+    * very simple but most compatible; does not look very pretty
+* odt
+    * we should prefer this as backup solution if we can not build the latex output without errors
+
+Steps to convert:  
+
+1. download the wiki just as a normal git repository:  
+`     git clone https://github.com/sneumann/SemanticMetabolomics.wiki.git`  
+2. run pandoc on all files, e.g. for pdf output:  
+`     pandoc -f markdown_github -t latex -o test.pdf *.md`  
