@@ -1,3 +1,5 @@
+### Chemical Identities
+
 This page gives a overview of the possibilities to use Chebi and Chembl in our semantic web approach.
 Both databases are already represented in semantic web resources. Following the idea of semantic web, we are using these resources instead of creating them by ourselves.  
 
@@ -10,8 +12,18 @@ At this time this means to use external sparql endpoints with appropriate querie
 
 But there are also some disadvantages:
 * we have to use the given structure
+   * which means less work in most cases -> so this is not really a disadvantage
 * if a resource is unavailable the whole system will not without problems
-* we have to maintain the system if a resource has changes in their URI   
+   * this is a very common and important problem
+* we have to maintain the system if a resource has changes in their URI
+   * if we would host a mirror, we had consistent URIs and the system availability in our responsibility    
+
+Question: Is it possible to use external and internal resources at the same time? - maybe yes: if the whole URIs are used in the downloadable resources we could just keep them without restructuring the dataset, but we would need some kind of intelligent query (or 2 query systems for the different hosts).
+
 Because of the different maintainers these (dis)advantages will be explained in corresponding paragraphs.   
  
 Well, this page represents a conclusion of the different documentations of Chebi and Chembl, but it is may be necessary to read the original documentations. 
+
+## Chembl
+
+The whole documentation is available at: https://www.ebi.ac.uk/rdf/documentation/chembl
