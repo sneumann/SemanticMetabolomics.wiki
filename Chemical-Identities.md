@@ -35,3 +35,15 @@ In our queries we will use the cco:substance class to identify molecules. In the
 ![](https://raw.githubusercontent.com/culpinnis/SemanticMetabolomics/master/Stuff/chembl_18_rdf_summary.png)
 ![](https://raw.githubusercontent.com/culpinnis/SemanticMetabolomics/master/Stuff/chembl_substance.png)
 ![](https://raw.githubusercontent.com/culpinnis/SemanticMetabolomics/master/Stuff/protege_chembl.png)
+
+## Chebi
+The Chebi rdf resource is maintained by bio2rdf? See issues...
+For sample queries and URIs take a look at the our "own definitions" wiki page.
+The Chebi support seems to be a bit wired, we should ask these guys for support.
+The documentation should be available at http://chebi.bio2rdf.org but faults with a 404!
+The RDF interface and their sparql endpoint are in working condition, but their web interface at bio2rdf.org can not resolve chebi ids?
+But I found out that the faced interface at http://chebi.bio2rdf.org/fct/facet.vsp?cmd=text&sid=4 is working without problems, so my conclusion is that something is just wrong configured. 
+At this interface I tested the following: http://chebi.bio2rdf.org/describe/?url=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FCHEBI_28179&sid=4 , which works.
+At this point we have two issues:
+ * what is the right URI to handle chebi ressources
+ * something at bio2rdf is not working and we should inform them about these problems
