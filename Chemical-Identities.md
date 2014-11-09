@@ -26,4 +26,6 @@ Well, this page represents a conclusion of the different documentations of Chebi
 
 ## Chembl
 
-The whole documentation is available at: https://www.ebi.ac.uk/rdf/documentation/chembl
+The whole documentation is available at: https://www.ebi.ac.uk/rdf/documentation/chembl   
+The Chembl semantic web resource is hosted and developed by EBI.
+![](https://www.ebi.ac.uk/chembl/extra/RDF/chembl_18_rdf_summary.png)
