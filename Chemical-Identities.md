@@ -55,7 +55,7 @@ At this point we have two issues:
  * what is the right URI to handle chebi ressources
  * something at bio2rdf is not working and we should inform them about these problems
 
-### Bioporatl Sparql Endpoint
+### Bioportal Sparql Endpoint
 There is a spraql endpoint at http://sparql.bioontology.org , too. 
 Example Query: http://sparql.bioontology.org/?query=SELECT+DISTINCT+%3Fproperty+%3FhasValue+%3FisValueOf%0D%0AWHERE+%7B%0D%0A++%7B+%3Chttp%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FCHEBI_3374%3E+%3Fproperty+%3FhasValue+%7D%0D%0A++UNION%0D%0A++%7B+%3FisValueOf+%3Fproperty+%3Chttp%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FCHEBI_3374%3E+%7D%0D%0A%7D%0D%0ALIMIT+1000&outputformat=browse&kboption=ontologies&csrfmiddlewaretoken=96352b1daaa90830ab88cb1b5c59ca0b   
 But we can not use this, because it is terrible. 
