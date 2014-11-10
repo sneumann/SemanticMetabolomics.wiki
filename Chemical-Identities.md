@@ -32,9 +32,9 @@ Downloadable Version at ftp://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBL-RDF/
 
 In our queries we will use the cco:substance class to identify molecules. In the future there will be sample queries at this point.
 
-![](https://raw.githubusercontent.com/culpinnis/SemanticMetabolomics/master/Stuff/chembl_18_rdf_summary.png)
-![](https://raw.githubusercontent.com/culpinnis/SemanticMetabolomics/master/Stuff/chembl_substance.png)
-![](https://raw.githubusercontent.com/culpinnis/SemanticMetabolomics/master/Stuff/protege_chembl.png)
+![](https://raw.githubusercontent.com/culpinnis/SemanticMetabolomics/master/docs/chembl_18_rdf_summary.png)
+![](https://raw.githubusercontent.com/culpinnis/SemanticMetabolomics/master/docs/chembl_substance.png)
+![](https://raw.githubusercontent.com/culpinnis/SemanticMetabolomics/master/docs/protege_chembl.png)
 
 ## Chebi
 The Chebi rdf resource is maintained by bio2rdf? See issues...
