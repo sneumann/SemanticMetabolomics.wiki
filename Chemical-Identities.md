@@ -13,7 +13,7 @@ At this time this means to use external sparql endpoints with appropriate querie
 But there are also some disadvantages:
 * we have to use the given structure
    * which means less work in most cases -> so this is not really a disadvantage
-* if a resource is unavailable the whole system will not without problems
+* if a resource is unavailable the whole system will not work without problems
    * this is a very common and important problem
 * we have to maintain the system if a resource has changes in their URI
    * if we would host a mirror, we had consistent URIs and the system availability in our responsibility    
