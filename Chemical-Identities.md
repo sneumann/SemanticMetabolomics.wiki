@@ -37,6 +37,13 @@ In our queries we will use the cco:substance class to identify molecules. In the
 ![](https://raw.githubusercontent.com/culpinnis/SemanticMetabolomics/master/docs/protege_chembl.png)
 
 ## Chebi
+Downloadable Version at http://download.bio2rdf.org/release/3/bioportal/chebi.nq.gz
+Some kind of documentation/statistics at http://download.bio2rdf.org/release/3/bioportal/bioportal.html
+Schema or Ontology at ??? just not found yet...
+
+
+
+
 The Chebi rdf resource is maintained by bio2rdf? See issues...
 For sample queries and URIs take a look at the our "own definitions" wiki page.
 The Chebi support seems to be a bit wired, we should ask these guys for support.
