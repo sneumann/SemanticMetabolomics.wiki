@@ -41,6 +41,10 @@ with the properties:
 Whole picture:
 ![](https://raw.githubusercontent.com/sneumann/SemanticMetabolomics/master/docs/substance_big.bmp)
 
+some notes:   
+* this endpoint is very stable
+* the ontology is not changed anymore/very often
+
 ## Chebi
 Downloadable Version at http://download.bio2rdf.org/release/3/bioportal/chebi.nq.gz    
 Some kind of documentation/statistics at http://download.bio2rdf.org/release/3/bioportal/bioportal.html   
