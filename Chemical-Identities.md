@@ -33,8 +33,13 @@ Downloadable Version at ftp://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBL-RDF/
 In our queries we will use the cco:substance class to identify molecules. In the future there will be sample queries at this point.
 
 ![](https://raw.githubusercontent.com/culpinnis/SemanticMetabolomics/master/docs/chembl_18_rdf_summary.png)
+You can view to whole ontology at: [OWLGrEd](http://owlgred.lumii.lv/online_visualization/4ggw)
+The interesting part for this project is the substance class:
 ![](https://raw.githubusercontent.com/culpinnis/SemanticMetabolomics/master/docs/chembl_substance.png)
+with the properties:
 ![](https://raw.githubusercontent.com/culpinnis/SemanticMetabolomics/master/docs/protege_chembl.png)
+Whole picture:
+![](https://raw.githubusercontent.com/sneumann/SemanticMetabolomics/master/docs/substance_big.bmp)
 
 ## Chebi
 Downloadable Version at http://download.bio2rdf.org/release/3/bioportal/chebi.nq.gz    
