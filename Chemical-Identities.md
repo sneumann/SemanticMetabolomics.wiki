@@ -19,6 +19,7 @@ But there are also some disadvantages:
    * if we would host a mirror, we had consistent URIs and the system availability in our responsibility    
 
 Question: Is it possible to use external and internal resources at the same time? - maybe yes: if the whole URIs are used in the downloadable resources we could just keep them without restructuring the dataset, but we would need some kind of intelligent query (or 2 query systems for the different hosts).
+This page is maybe useful: http://www.w3.org/TR/sparql11-federated-query/#variableService
 
 Because of the different maintainers these (dis)advantages will be explained in corresponding paragraphs.   
  
@@ -48,7 +49,6 @@ some notes:
 ## Chebi
 Downloadable Version at http://download.bio2rdf.org/release/3/bioportal/chebi.nq.gz    
 Some kind of documentation/statistics at http://download.bio2rdf.org/release/3/bioportal/bioportal.html   
-Schema or Ontology at ??? just not found yet...   
    
    
    
