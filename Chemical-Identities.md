@@ -50,10 +50,11 @@ Notes:
 Downloadable Version at http://download.bio2rdf.org/release/3/bioportal/chebi.nq.gz    
 Some kind of documentation/statistics at http://download.bio2rdf.org/release/3/bioportal/bioportal.html   
 According to the definition at bio2rdf, it is the same definition developed by www.ebi.ac.uk/efo    
-![](https://raw.githubusercontent.com/sneumann/SemanticMetabolomics/master/docs/bio2rdfchebi.bmp)
+![](https://raw.githubusercontent.com/sneumann/SemanticMetabolomics/master/docs/bio2rdfchebi.bmp)    
+
 You can figure out the ontology by downloading the lastest obo or owl at [EBI-EFO](http://www.ebi.ac.uk/efo/).Please note that the ontology is very big, so a whole visualization is not possible. In addition you can use the resources at [EBIs OLS](http://www.ebi.ac.uk/ontology-lookup/browse.do?ontName=EFO) or [NCBO](http://purl.bioontology.org/ontology/EFO) and visualize the classes.   
 
-Note:    
+Notes:    
 * There are some differences between the ontology browser, the ontology and the ontology used by bio2rdf. But all in all this is not a big clue. 
 * You should use a sample query out of this wiki to get a idea of the structure. 
 * You can even use the bio2rdf URIs in a browser to get a RDF description of these classes and properties.
