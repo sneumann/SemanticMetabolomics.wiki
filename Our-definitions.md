@@ -16,5 +16,6 @@ E.g. `http://rdf.ebi.ac.uk/resource/chembl/molecule/CHEMBL423707`
 This URI will deliver a web page containing all informations (if browsed via web using the about statement) or directly RDF. It seems to possible to use this URI directly for RDF queries on the EBI sparql endpoint.
 
 ### Notes
-* We will not use identifiers.org. They are supposed to resolve both URIs, but at this time the support especially for Chebi seems to be broken. Along these problems they do not follow the definitions by bio2rdf and this seems to be inconsistent. 
+* identifiers.org is working: `http://identifiers.org/chebi/CHEBI:27566`, but the URLs in the bio2rdf dataset are just plain wrong. They're missing the "/chebi" part, so using the dataset to resolve URIs is not an option.
+We will inform bio2rdf about this.
 * We have to convert all URIs if something is changed by ebi or bio2rdf. Maybe identifiers.org should be informed about the problems...It would be more consistent to use them (because they are supposed to be used even by the RDF information/RDF output on bio2rdf.org)
