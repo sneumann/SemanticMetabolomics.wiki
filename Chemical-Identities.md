@@ -56,7 +56,7 @@ The ontology is the same used before (as bio2rdf says - look at the "old notes")
 In the future a visualization of the ontology will be given at this place.
 
 
-# Old notes; should be merged with new text
+#### Old notes; should be merged with new text
 Downloadable version at http://download.bio2rdf.org/release/3/bioportal/chebi.nq.gz    
 Some kind of documentation/statistics at http://download.bio2rdf.org/release/3/bioportal/bioportal.html   
 According to the definition at bio2rdf, it is the same definition developed by www.ebi.ac.uk/efo    
