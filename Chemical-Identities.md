@@ -1,7 +1,8 @@
 ### Chemical Identities
 
 This page gives a overview of the possibilities to use Chebi and Chembl in our semantic web approach.
-Both databases are already represented in semantic web resources. Following the idea of semantic web, we are using these resources instead of creating them by ourselves.  
+Both databases are already represented in semantic web resources. Following the idea of semantic web, we are using these resources instead of creating them by ourselves.
+But for being consistent, we will host all resources on our own server (because we want to show what could be possible).
 
 At this time this means to use external sparql endpoints with appropriate queries with the following advantages:
 * independence of the design and structure: 
@@ -21,7 +22,8 @@ But there are also some disadvantages:
 Question: Is it possible to use external and internal resources at the same time? - maybe yes: if the whole URIs are used in the downloadable resources we could just keep them without restructuring the dataset, but we would need some kind of intelligent query (or 2 query systems for the different hosts).
 This page is maybe useful: http://www.w3.org/TR/sparql11-federated-query/#variableService
 
-Because of the different maintainers these (dis)advantages will be explained in corresponding paragraphs.   
+Because of the different maintainers these (dis)advantages will be explained in corresponding paragraphs.
+
  
 Well, this page represents a conclusion of the different documentations of Chebi and Chembl, but it is may be necessary to read the original documentations. 
 
@@ -47,7 +49,15 @@ Notes:
 * the ontology is not changed anymore/very often
 
 ## Chebi
-Downloadable Version at http://download.bio2rdf.org/release/3/bioportal/chebi.nq.gz    
+
+We are using the official chebi resource by EBI. Downloadable version at ftp://ftp.ebi.ac.uk/pub/databases/chebi/ontology/ .
+There is no sparql-Endpoint yet, so it is not possible to make some service queries. 
+The ontology is the same used before (as bio2rdf says - look at the "old notes").
+In the future a visualization of the ontology will be given at this place.
+
+
+# Old notes; should be merged with new text
+Downloadable version at http://download.bio2rdf.org/release/3/bioportal/chebi.nq.gz    
 Some kind of documentation/statistics at http://download.bio2rdf.org/release/3/bioportal/bioportal.html   
 According to the definition at bio2rdf, it is the same definition developed by www.ebi.ac.uk/efo    
 ![](https://raw.githubusercontent.com/sneumann/SemanticMetabolomics/master/docs/bio2rdfchebi.bmp)    
