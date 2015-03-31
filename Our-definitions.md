@@ -5,6 +5,11 @@ This is the place for the documentation of our own definitions.
 ### Chebi
 
 Whenever we have to use a URI for chebi we will use:
+`http://purl.obolibrary.org/obo/$CHEBI_ID`
+These URIs are in the Chebi dataset (look at the corresponding wiki entry) and they are resolved to the Chebi web interface.
+
+
+##### old notes
 `http://bio2rdf.org/chebi:$CHEBI_ID`.
 E.g. `http://bio2rdf.org/chebi:3374`
 This URI will return all known informations in bio2rdf about this ChebiID in XML-RDF, which seems to be very consistent and in the mind of semantic web. 
