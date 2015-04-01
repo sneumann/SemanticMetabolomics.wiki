@@ -1,7 +1,7 @@
 For an example of a MassBank record, please look [here](https://github.com/sneumann/SemanticMetabolomics/wiki/MassBank-record-example)
 
 The current state of RDF MassBank as a graph:
-![](https://github.com/ermueller/SemanticMetabolomics/raw/master/graphics_temp/Currentstate.jpg)
+![](https://raw.githubusercontent.com/sneumann/SemanticMetabolomics/master/docs/MassBank.jpg)
 
 This model currently consists of 5 classes and 17 predicates and is described in our Git at https://github.com/ermueller/SemanticMetabolomics/blob/master/definitions/mb.ttl (Terse Triple Language, the turtle RDF syntax).
 
