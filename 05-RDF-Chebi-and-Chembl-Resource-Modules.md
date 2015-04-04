@@ -114,7 +114,7 @@ The properties of a molecule in this ontology are directly identified by a predi
 http://purl.obolibrary.org/obo#InChIKey` defines the InChIKey and for the given example it has the value: `InChI=1S/C17H18FN3O3/c18-13-7-11-14(8-15(13)20-5-3-19-4-6-20)21(10-1-2-10)9-12(16(11)22)17(23)24/h7-10,19H,1-6H2,(H,23,24)` .
 You can look at some sample queries at [[02 Competency Questions]].
 
-## Old notes; should be merged with new text
+## Old notes; should be merged with new text or removed
 ###Chebi
 Downloadable version at http://download.bio2rdf.org/release/3/bioportal/chebi.nq.gz    
 Some kind of documentation/statistics at http://download.bio2rdf.org/release/3/bioportal/bioportal.html   
