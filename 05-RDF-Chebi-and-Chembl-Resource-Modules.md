@@ -1,7 +1,7 @@
 ### Chemical Identities
 
 This page gives a overview of the possibilities to use Chebi and Chembl in our semantic web approach.
-Both databases are already represented in semantic web resources. Following the idea of semantic web, we are using these resources instead of creating them by ourselves.
+Both databases are already represented in semantic web resources. You can read the [[07 Discussion about service queries and local ontologies]] to get more information about already represented resources. 
 
  
 Well, this page represents a conclusion of the different documentations of Chebi and Chembl, but it is may be necessary to read the original documentations. 
