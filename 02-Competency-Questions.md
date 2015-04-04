@@ -21,7 +21,6 @@ terms, and a selection of everything that is "located_in" Germany (http://www.eb
 
 ***regarding to competency questions***
 
-
 Select all MassBank records about ChEBI compounds:
 ```
 ### All records with respective chebi links
@@ -36,6 +35,7 @@ WHERE{
    }
 ```
 ***further examples***
+
 Query for synonyms to a compound in a specific record
 ```
 ### All synonyms to the chemical entity in the
