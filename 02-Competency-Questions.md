@@ -17,7 +17,8 @@ We have collected a set of competency questions:
 1. Select all MassBank records of stuff measured in e.g. Germany, Europe or Switzerland. This will require annotation of the records with the gazetteer (http://bioportal.bioontology.org/ontologies/GAZ/) ontology
 terms, and a selection of everything that is "located_in" Germany (http://www.ebi.ac.uk/ontology-lookup/browse.do?ontName=GAZ&termId=GAZ:00002646&termName=Germany) or "located_in" Switzerland (http://www.ebi.ac.uk/ontology-lookup/?termId=GAZ%3A00002941). This is very similar to the NCBI taxonomy query for all brassicacae. Swiss queries could cover multiple locations with samples collected from e.g. different cantons.
 
-**Example queries ()**
+**Example queries**
+
 ***regarding to competency questions***
 Select all MassBank records about ChEBI compounds:
     ### All records with respective chebi links
