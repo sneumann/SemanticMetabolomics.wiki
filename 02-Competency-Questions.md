@@ -74,4 +74,86 @@ WHERE{
  ?c mbco:chebi_link ?l.
  ?k skos:exactMatch ?l.
 }
-```	
+```
+Depictions of all molecules of all records (massbank-chembl-chebi)	
+
+```
+### Find depictions of all molecules of all records (chembl)
+PREFIX purl: <http://purl.obolibrary.org/obo#>
+PREFIX purldata: <http://purl.obolibrary.org/obo/>
+PREFIX mbco: <http://www.ipb-halle.de/ontology/mbco#>
+SELECT ?r ?d
+WHERE{
+ ?r a mbco:record.
+ ?r mbco:describes ?a.
+ ?a mbco:has_output ?s.
+ ?s mbco:identifies ?c.
+ ?c mbco:chebi_link ?l.
+ ?k skos:exactMatch ?l.
+ ?k foaf:depiction ?d
+}
+```
+Depicts all records that describe the compound with chembl 22 (chembl-chebi-massbank)
+
+```
+### All records in massbank that have the compound with chembl-Id 22
+PREFIX purl: <http://purl.obolibrary.org/obo#>
+PREFIX purldata: <http://purl.obolibrary.org/obo/>
+PREFIX mbco: <http://www.ipb-halle.de/ontology/mbco#>
+PREFIX chembl: <http://rdf.ebi.ac.uk/terms/chembl#>
+SELECT ?k ?r
+WHERE{
+ ?k a chembl:SmallMolecule.
+ ?k chembl:chemblId "CHEMBL22".
+ ?k skos:exactMatch ?l.
+ ?c a mbco:chemical_entity.
+ ?c mbco:chebi_link ?l.
+ ?c mbco:identified_by ?s.
+ ?s mbco:is_output_of ?a.
+ ?a mbco:is_described_by ?r
+}
+```
+All herbicides in chebi dataset	
+
+```
+### All chebi compounds that have role herbicide
+PREFIX purl: <http://purl.obolibrary.org/obo#>
+PREFIX purldata: <http://purl.obolibrary.org/obo/>
+PREFIX mbco: <http://www.ipb-halle.de/ontology/mbco#>
+PREFIX chembl: <http://rdf.ebi.ac.uk/terms/chembl#>
+SELECT DISTINCT ?l ?n
+WHERE{
+ ?l rdfs:subClassOf ?m.
+ ?m owl:onProperty purl:has_role.
+ ?m owl:someValuesFrom ?n.
+ ?n <http://www.w3.org/2000/01/rdf-schema#label> ?o.
+ FILTER(STR(?o) = "herbicide")
+}
+```
+All chembl molecules who have a record in massbank with a peak with mz from 100 to 101
+```
+##All chembl molecules who have a record in massbank with a peak with ##mz from 100 to 101
+PREFIX purl: <http://purl.obolibrary.org/obo#>
+PREFIX purldata: <http://purl.obolibrary.org/obo/>
+PREFIX mbco: <http://www.ipb-halle.de/ontology/mbco#>
+PREFIX chembl: <http://rdf.ebi.ac.uk/terms/chembl#>
+SELECT DISTINCT ?chembl ?h
+WHERE{
+ ##Find peak with corresponding mz
+ ?p a mbco:peak.
+ ?p mbco:encodes_mz ?mz.
+ FILTER(xsd:decimal(?mz) >= 100).
+ FILTER(xsd:decimal(?mz) <= 101).
+ ##Find chembl compound of peak
+ ?p mbco:constituates ?s.
+ ?s mbco:identifies ?c.
+ ?c mbco:chebi_link ?link.
+ ?chembl skos:exactMatch ?link.
+ ?chembl chembl:chemblId ?ID.
+ ##Find record of peak
+ ?s mbco:is_output_of ?a.
+ ?a mbco:is_described_by ?r.
+ ?r mbco:hyperlink_record ?h 
+}
+ORDER BY asc(?chembl)
+```
