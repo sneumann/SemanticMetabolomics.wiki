@@ -1,4 +1,6 @@
-At this page we want to discuss to use of sample queries and the need of local hosting ontologies.
+#General dicussion
+
+At this page we want to discuss to use of service queries and the need of local hosting ontologies.
 On one hand it is wise not to mirror unnecessary copies of semantic web resources. But on the other there are often downtimes and changes in ontologies, which are not maintained directly by ourselves. 
 
 **But for being consistent, we will host all resources on our own server (because we want to show what could be possible).** Further this seems a good procedure, because it is always possible to make service queries. But with a local hosted resource you need not to do it. So it is possible to use local and service queries at the same time.
