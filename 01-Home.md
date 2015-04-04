@@ -44,16 +44,22 @@ In concept, this project consists mainly of four parts:
 4. Setting up a SPARQL-Endpoint using [Virtuoso](http://virtuoso.openlinksw.com/)
 
 ####MassBank
+
 [[04 RDF MassBank Resource Module]]
+
 For a current state of MassBank interlinking, visit the [RDF MassBank](https://github.com/sneumann/SemanticMetabolomics/wiki/RDF-MassBank-Resource-Module) wikipage.
 
 ####Metabolights
-[[04 RDF MassBank Resource Module]]
+
+[[06 RDF Metabolights Resource Module]]
+
 The RDFication of Metabolights is in an advanced state and will be added to the internal SPARQL-Endpoint in the course of the next week (proof-of-concept data sample)
 When this is done we will add more information.
 
 ####Chebi
+
 [[05 RDF Chebi and Chembl Resource Modules]]
+
 As Chebi is used as an interlinking tool, the first requirement would be to have data samples of databases to interlink - meaning, that this (like Metabolights) will be added shortly.
 
 ####SPARQL-Endpoint
