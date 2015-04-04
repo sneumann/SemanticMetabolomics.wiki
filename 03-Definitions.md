@@ -1,6 +1,11 @@
 This is the place for the documentation of our own definitions (or existing definitions used).
 
 #URI
+## Massbank and own prefix
+
+Our own prefix will be `http://msbi.ipb-halle.de/rdf/`. 
+It will be used for our own data sets and definitions. Further details will be available soon.
+
 ## Chebi and Chembl
 ### Chebi
 
