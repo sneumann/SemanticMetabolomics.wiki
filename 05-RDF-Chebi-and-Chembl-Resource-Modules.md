@@ -32,7 +32,7 @@ The whole documentation is available at: https://www.ebi.ac.uk/rdf/documentation
 The Chembl semantic web resource is hosted and developed by EBI.   
 Downloadable Version at ftp://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBL-RDF/   
 
-In our queries we will use the cco:substance class to identify molecules. You can look at some sample queries at [[02 Competency Questions]]
+In our queries we will use the cco:substance class to identify molecules. You can look at some sample queries at [[02 Competency Questions]].
  
 
 ![](https://raw.githubusercontent.com/culpinnis/SemanticMetabolomics/master/docs/chembl_18_rdf_summary.png)
@@ -53,7 +53,10 @@ Notes:
 We are using the official chebi resource by EBI. Downloadable version at ftp://ftp.ebi.ac.uk/pub/databases/chebi/ontology/ .
 There is no sparql-Endpoint yet, so it is not possible to make some service queries. 
 The ontology is the same used before (as bio2rdf says - look at the "old notes").
-In the future a visualization of the ontology will be given at this place.
+A visualization of this ontology is not possible due to its size. But you can use Tools like OBO-Edit or OWLgred to do so. 
+To show the complexity of this ontology a example on CHEBI:1000241 (ciprofloaxacin) is given below:
+![Example chebi_100241](https://raw.githubusercontent.com/sneumann/SemanticMetabolomics/master/docs/chebi_100241.png)
+
 
 
 #### Old notes; should be merged with new text
