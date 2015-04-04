@@ -14,19 +14,19 @@ Contents:
     </a>
     <ol type = "1">
       <li>
-        <a href="https://github.com/sneumann/SemanticMetabolomics/01-Home#overall-set-up"> Overall set-up </a>
+        <a href="https://github.com/sneumann/SemanticMetabolomics/wiki/01-Home#overall-set-up"> Overall set-up </a>
       </li>
     </ol>
   </li>
 </ol>
-1. [Core model](https://github.com/sneumann/SemanticMetabolomics/01-Home#core-model)
-  1. [MassBank](https://github.com/sneumann/SemanticMetabolomics/01-Home#massbank)
-  1. [Metabolights](https://github.com/sneumann/SemanticMetabolomics/01-Home#metabolights)
-  1. [Chebi](https://github.com/sneumann/SemanticMetabolomics/01-Home#chebi)
-  1. [SPARQL-Endpoint](https://github.com/sneumann/SemanticMetabolomics/01-Home#sparql-endpoint)
-2. [Generalized Workflow of creating an rdf-Resource] (https://github.com/sneumann/SemanticMetabolomics/01-Home#generalized-workflow-of-creating-an-rdf-resource)
-3. [Supplemental material](https://github.com/sneumann/SemanticMetabolomics/01-Home#supplemental-material)
-  1. [Links and Tools](https://github.com/sneumann/SemanticMetabolomics/01-Home#links-and-tools)
+1. [Core model](https://github.com/sneumann/SemanticMetabolomics/wiki/01-Home#core-model)
+  1. [MassBank](https://github.com/sneumann/SemanticMetabolomics/wiki/01-Home#massbank)
+  1. [Metabolights](https://github.com/sneumann/SemanticMetabolomics/wiki/01-Home#metabolights)
+  1. [Chebi](https://github.com/sneumann/SemanticMetabolomics/wiki/01-Home#chebi)
+  1. [SPARQL-Endpoint](https://github.com/sneumann/SemanticMetabolomics/wiki/01-Home#sparql-endpoint)
+2. [Generalized Workflow of creating an rdf-Resource] (https://github.com/sneumann/SemanticMetabolomics/wiki/01-Home#generalized-workflow-of-creating-an-rdf-resource)
+3. [Supplemental material](https://github.com/sneumann/SemanticMetabolomics/wiki/01-Home#supplemental-material)
+  1. [Links and Tools](https://github.com/sneumann/SemanticMetabolomics/wiki/01-Home#links-and-tools)
 
 ##Scope of this wiki
 This wiki captures the basic setup for a prototypic RDF resource mirroring essential MassBank data along the Semantic Web and LOD data paradigm. First focusing on mass spectrometry use cases, it can later serve as a test case for wider i.e. COSMOS efforts towards a semantic web of metabolomics data resources. The production version hence later needs to be reimplemented in a more decentralized way and will be expandede.g. to fulfill the requirements of the NMR world as well, i.e. by linking to HMDB data.
