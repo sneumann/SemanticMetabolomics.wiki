@@ -26,7 +26,7 @@ Because of the different maintainers these (dis)advantages will be explained in 
 
 #How to do service queries
 ##automatic service query
-The sparql interface of virtuoso can make automatic service queries by using the sponger. In the picture below it the menu is shown: 
+The sparql interface of virtuoso can do automatic service queries by using the sponger. In the picture below it the menu is shown: 
 ![Sponger selection](https://raw.githubusercontent.com/sneumann/SemanticMetabolomics/master/docs/sponger.png)
 ##manual service query
 
