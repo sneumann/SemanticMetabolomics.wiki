@@ -91,7 +91,40 @@ To show the complexity of this ontology a example on CHEBI:1000241 (ciprofloaxac
 ![Example chebi_100241](https://raw.githubusercontent.com/sneumann/SemanticMetabolomics/master/docs/chebi_100241.png)
 
 The properties of a molecule in this ontology are directly identified by a predicate. For example `
-http://purl.obolibrary.org/obo#InChIKey` defines the InChIKey and for the given example it has the value: `InChI=1S/C17H18FN3O3/c18-13-7-11-14(8-15(13)20-5-3-19-4-6-20)21(10-1-2-10)9-12(16(11)22)17(23)24/h7-10,19H,1-6H2,(H,23,24)` .
+http://purl.obolibrary.org/obo#InChIKey` defines the InChIKey. An example query to get all InChIKeys of all molecules of all records could be:
+```
+### Find depictions of all molecules of all records (chembl), look to their chebi entry and print the InChIkey
+PREFIX purl: <http://purl.obolibrary.org/obo#>
+PREFIX purldata: <http://purl.obolibrary.org/obo/>
+PREFIX mbco: <http://www.ipb-halle.de/ontology/mbco#>
+PREFIX SIO: <http://semanticscience.org/ontology/sio.owl>
+SELECT ?r ?l ?d
+WHERE{
+ ?r a mbco:record.
+ ?r mbco:describes ?a.
+ ?a mbco:has_output ?s.
+ ?s mbco:identifies ?c.
+ ?c mbco:chebi_link ?l.
+ ?l <http://purl.obolibrary.org/obo#InChIKey> ?d
+}
+LIMIT 100
+```
+
+sample output:
+```
+r	l	d
+http://www.ipb-halle.de/ontologydata/record:UF406703	http://purl.obolibrary.org/obo/CHEBI_100241	"InChIKey=MYSWGUAQZAJSOK-UHFFFAOYSA-N"^^<http://www.w3.org/2001/XMLSchema#string>
+http://www.ipb-halle.de/ontologydata/record:EA027612	http://purl.obolibrary.org/obo/CHEBI_100241	"InChIKey=MYSWGUAQZAJSOK-UHFFFAOYSA-N"^^<http://www.w3.org/2001/XMLSchema#string>
+http://www.ipb-halle.de/ontologydata/record:UF406704	http://purl.obolibrary.org/obo/CHEBI_100241	"InChIKey=MYSWGUAQZAJSOK-UHFFFAOYSA-N"^^<http://www.w3.org/2001/XMLSchema#string>
+http://www.ipb-halle.de/ontologydata/record:EA027609	http://purl.obolibrary.org/obo/CHEBI_100241	"InChIKey=MYSWGUAQZAJSOK-UHFFFAOYSA-N"^^<http://www.w3.org/2001/XMLSchema#string>
+http://www.ipb-halle.de/ontologydata/record:EA027613	http://purl.obolibrary.org/obo/CHEBI_100241	"InChIKey=MYSWGUAQZAJSOK-UHFFFAOYSA-N"^^<http://www.w3.org/2001/XMLSchema#string>
+http://www.ipb-halle.de/ontologydata/record:UF406701	http://purl.obolibrary.org/obo/CHEBI_100241	"InChIKey=MYSWGUAQZAJSOK-UHFFFAOYSA-N"^^<http://www.w3.org/2001/XMLSchema#string>
+http://www.ipb-halle.de/ontologydata/record:EA027601	http://purl.obolibrary.org/obo/CHEBI_100241	"InChIKey=MYSWGUAQZAJSOK-UHFFFAOYSA-N"^^<http://www.w3.org/2001/XMLSchema#string>
+http://www.ipb-halle.de/ontologydata/record:EA027606	http://purl.obolibrary.org/obo/CHEBI_100241	"InChIKey=MYSWGUAQZAJSOK-UHFFFAOYSA-N"^^<http://www.w3.org/2001/XMLSchema#string>
+http://www.ipb-halle.de/ontologydata/record:EA027602	http://purl.obolibrary.org/obo/CHEBI_100241	"InChIKey=MYSWGUAQZAJSOK-UHFFFAOYSA-N"^^<http://www.w3.org/2001/XMLSchema#string>
+http://www.ipb-halle.de/ontologydata/record:EA027603	http://purl.obolibrary.org/obo/CHEBI_100241	"InChIKey=MYSWGUAQZAJSOK-UHFFFAOYSA-N"^^<http://www.w3.org/2001/XMLSchema#string>
+http://www.ipb-halle.de/ontologydata/record:EA027604	http://purl.obolibrary.org/obo/CHEBI_100241	"InChIKey=MYSWGUAQZAJSOK-UHFFFAOYSA-N"^^<http://www.w3.org/2001/XMLSchema#string>
+```
 You can look at some sample queries at [[02 Competency Questions]].
 
 ## Old notes; should be merged with new text or removed
