@@ -23,3 +23,12 @@ But there are also some disadvantages:
 This page is maybe useful: http://www.w3.org/TR/sparql11-federated-query/#variableService
 
 Because of the different maintainers these (dis)advantages will be explained in corresponding paragraphs at [[05 RDF Chebi and Chembl Resource Modules]].
+
+#How to do a service queries
+##automatic service query
+The sparql interface of virtuoso can make automatic service queries by using the sponger. In the picture below it the menu is shown: 
+
+
+##manual service query
+
+An example will be given later. 
