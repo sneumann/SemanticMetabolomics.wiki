@@ -21,6 +21,6 @@ We will inform bio2rdf about this.
 
 ### Chembl
 
-For all ChemblIDs we will use: `http://rdf.ebi.ac.uk/resource/chembl/molecule/$CHEMBLID`.
+For all Chembl IDs we will use: `http://rdf.ebi.ac.uk/resource/chembl/molecule/$CHEMBLID`.
 E.g. `http://rdf.ebi.ac.uk/resource/chembl/molecule/CHEMBL22`
 This URI will deliver a web page containing all informations (if browsed via web using the about statement) or directly RDF. It seems to possible to use this URI directly for RDF queries on the EBI sparql endpoint.
