@@ -35,3 +35,43 @@ WHERE{
    ?c mbco:chebi_link ?l.
    }
 ```
+***further examples***
+Query for synonyms to a compound in a specific record
+```
+### All synonyms to the chemical entity in the
+### record with accession EA019908
+### ?l is in output for control reasons
+PREFIX purl: <http://purl.obolibrary.org/obo#>
+PREFIX purldata: <http://purl.obolibrary.org/obo/>
+PREFIX mbco: <http://www.ipb-halle.de/ontology/mbco#>
+SELECT ?r ?l ?k
+WHERE{
+ ?r a mbco:record.
+ ?r mbco:has_accession "EA019908".
+ ?r mbco:describes ?a.
+ ?a mbco:has_output ?s.
+ ?s mbco:identifies ?c.
+ ?c mbco:chebi_link ?l.
+ ?l purl:Synonym ?k.
+}
+```
+MassBank-Record to chembl
+
+```
+### Find chembl link of compound within record by using the chebi-
+### connection
+### Chembl has chebi as skos:exactMatch (questionable, should be an abstraction of that predicate)
+PREFIX purl: <http://purl.obolibrary.org/obo#>
+PREFIX purldata: <http://purl.obolibrary.org/obo/>
+PREFIX mbco: <http://www.ipb-halle.de/ontology/mbco#>
+SELECT ?r ?k
+WHERE{
+ ?r a mbco:record.
+ ?r mbco:has_accession "EA019908".
+ ?r mbco:describes ?a.
+ ?a mbco:has_output ?s.
+ ?s mbco:identifies ?c.
+ ?c mbco:chebi_link ?l.
+ ?k skos:exactMatch ?l.
+}
+```	
