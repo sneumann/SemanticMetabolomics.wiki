@@ -2,7 +2,7 @@
 
 This page gives a overview of the possibilities to use Chebi and Chembl in our semantic web approach.
 Both databases are already represented in semantic web resources. Following the idea of semantic web, we are using these resources instead of creating them by ourselves.
-**But for being consistent, we will host all resources on our own server (because we want to show what could be possible).** Further this seems a good procedure, because it is always possible to make service queries. But with a local hosted resource you have not do it. So it is possible to use local and service queries at the same time.
+**But for being consistent, we will host all resources on our own server (because we want to show what could be possible).** Further this seems a good procedure, because it is always possible to make service queries. But with a local hosted resource you need not to do it. So it is possible to use local and service queries at the same time.
 
 In the following the advantages of service queries are listed:
 * independence of the design and structure: 
