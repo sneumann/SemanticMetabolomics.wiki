@@ -2,9 +2,9 @@
 
 This page gives a overview of the possibilities to use Chebi and Chembl in our semantic web approach.
 Both databases are already represented in semantic web resources. Following the idea of semantic web, we are using these resources instead of creating them by ourselves.
-But for being consistent, we will host all resources on our own server (because we want to show what could be possible).
+**But for being consistent, we will host all resources on our own server (because we want to show what could be possible).** Further this seems a good procedure, because it is always possible to make service queries. But with a local hosted resource you have not do it. So it is possible to use local and service queries at the same time.
 
-At this time this means to use external sparql endpoints with appropriate queries with the following advantages:
+In the following the advantages of service queries are listed:
 * independence of the design and structure: 
     * if something is changed we do not need to maintain it directly
     * in the worst case we just have to restructure the query to possibly changed spraql endpoints
@@ -19,7 +19,6 @@ But there are also some disadvantages:
 * we have to maintain the system if a resource has changed the URI
    * if we would host a mirror, we had consistent URIs and the system availability in our responsibility    
 
-Question: Is it possible to use external and internal resources at the same time? - maybe yes: if the whole URIs are used in the downloadable resources we could just keep them without restructuring the dataset, but we would need some kind of intelligent query (or 2 query systems for the different hosts).
 This page is maybe useful: http://www.w3.org/TR/sparql11-federated-query/#variableService
 
 Because of the different maintainers these (dis)advantages will be explained in corresponding paragraphs.
