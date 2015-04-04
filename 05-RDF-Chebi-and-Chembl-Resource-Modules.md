@@ -32,7 +32,8 @@ The whole documentation is available at: https://www.ebi.ac.uk/rdf/documentation
 The Chembl semantic web resource is hosted and developed by EBI.   
 Downloadable Version at ftp://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBL-RDF/   
 
-In our queries we will use the cco:substance class to identify molecules. In the future there will be sample queries at this point.
+In our queries we will use the cco:substance class to identify molecules. You can look at some sample queries at [[02 Competency Questions]]
+ 
 
 ![](https://raw.githubusercontent.com/culpinnis/SemanticMetabolomics/master/docs/chembl_18_rdf_summary.png)
 You can view to whole ontology at: [OWLGrEd](http://owlgred.lumii.lv/online_visualization/4ggw)
