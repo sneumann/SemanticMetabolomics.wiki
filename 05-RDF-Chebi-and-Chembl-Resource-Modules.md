@@ -44,6 +44,58 @@ with the properties:
 Whole picture:
 ![](https://raw.githubusercontent.com/sneumann/SemanticMetabolomics/master/docs/substance_big.bmp)
 
+Chemble uses [SIO](https://code.google.com/p/semanticscience/wiki/SIO) to describe attributes of the chemical entities. This means that every attribute is a new class and you have to use the identifiers of SIO to get the information. An example which is a modified version of the first query at [[02 Competency Questions]], is given below.
+
+
+```
+### Find depictions of all molecules of all records (chembl) and print their attributes
+PREFIX purl: <http://purl.obolibrary.org/obo#>
+PREFIX purldata: <http://purl.obolibrary.org/obo/>
+PREFIX mbco: <http://www.ipb-halle.de/ontology/mbco#>
+PREFIX SIO: <http://semanticscience.org/ontology/sio.owl>
+SELECT ?r ?l ?d ?p ?pl
+WHERE{
+ ?r a mbco:record.
+ ?r mbco:describes ?a.
+ ?a mbco:has_output ?s.
+ ?s mbco:identifies ?c.
+ ?c mbco:chebi_link ?l.
+ ?k skos:exactMatch ?l.
+ ?k rdfs:label ?d.
+ ?k <http://semanticscience.org/resource/SIO_000008> ?p.
+ ?p rdfs:label ?pl
+}
+LIMIT 100
+```
+Sample output entry:
+```
+r	l	d	p	pl
+http://www.ipb-halle.de/ontologydata/record:UF406703	http://purl.obolibrary.org/obo/CHEBI_100241	CIPROFLOXACIN	http://rdf.ebi.ac.uk/resource/chembl/molecule/CHEMBL8#standard_inchi	CHEMBL8 Standard InChi
+http://www.ipb-halle.de/ontologydata/record:UF406703	http://purl.obolibrary.org/obo/CHEBI_100241	CIPROFLOXACIN	http://rdf.ebi.ac.uk/resource/chembl/molecule/CHEMBL8#standard_inchi_key	CHEMBL8 Standard InChi Key: MYSWGUAQZAJSOK-UHFFFAOYSA-N
+http://www.ipb-halle.de/ontologydata/record:UF406703	http://purl.obolibrary.org/obo/CHEBI_100241	CIPROFLOXACIN	http://rdf.ebi.ac.uk/resource/chembl/molecule/CHEMBL8#canonical_smiles	CHEMBL8 Canonical Smiles
+http://www.ipb-halle.de/ontologydata/record:UF406703	http://purl.obolibrary.org/obo/CHEBI_100241	CIPROFLOXACIN	http://rdf.ebi.ac.uk/resource/chembl/molecule/CHEMBL8#alogp	CHEMBL8 ALogP: -1.27
+http://www.ipb-halle.de/ontologydata/record:UF406703	http://purl.obolibrary.org/obo/CHEBI_100241	CIPROFLOXACIN	http://rdf.ebi.ac.uk/resource/chembl/molecule/CHEMBL8#mw_freebase	CHEMBL8 Freebase Molecular Weight: 331.34
+http://www.ipb-halle.de/ontologydata/record:UF406703	http://purl.obolibrary.org/obo/CHEBI_100241	CIPROFLOXACIN	http://rdf.ebi.ac.uk/resource/chembl/molecule/CHEMBL8#hba	CHEMBL8 Hydrogen Bond Acceptors: 6
+http://www.ipb-halle.de/ontologydata/record:UF406703	http://purl.obolibrary.org/obo/CHEBI_100241	CIPROFLOXACIN	http://rdf.ebi.ac.uk/resource/chembl/molecule/CHEMBL8#hbd	CHEMBL8 Hydrogen Bond Donors: 2
+http://www.ipb-halle.de/ontologydata/record:UF406703	http://purl.obolibrary.org/obo/CHEBI_100241	CIPROFLOXACIN	http://rdf.ebi.ac.uk/resource/chembl/molecule/CHEMBL8#psa	CHEMBL8 Polar Surface Area: 72.88
+http://www.ipb-halle.de/ontologydata/record:UF406703	http://purl.obolibrary.org/obo/CHEBI_100241	CIPROFLOXACIN	http://rdf.ebi.ac.uk/resource/chembl/molecule/CHEMBL8#rtb	CHEMBL8 Rotatable Bonds: 3
+http://www.ipb-halle.de/ontologydata/record:UF406703	http://purl.obolibrary.org/obo/CHEBI_100241	CIPROFLOXACIN	http://rdf.ebi.ac.uk/resource/chembl/molecule/CHEMBL8#ro3_pass	CHEMBL8 RO3 Pass: N
+http://www.ipb-halle.de/ontologydata/record:UF406703	http://purl.obolibrary.org/obo/CHEBI_100241	CIPROFLOXACIN	http://rdf.ebi.ac.uk/resource/chembl/molecule/CHEMBL8#num_ro5_violations	CHEMBL8 RO5 Violations: 0
+http://www.ipb-halle.de/ontologydata/record:UF406703	http://purl.obolibrary.org/obo/CHEBI_100241	CIPROFLOXACIN	http://rdf.ebi.ac.uk/resource/chembl/molecule/CHEMBL8#med_chem_friendly	CHEMBL8 MedChem Friendly: N
+http://www.ipb-halle.de/ontologydata/record:UF406703	http://purl.obolibrary.org/obo/CHEBI_100241	CIPROFLOXACIN	http://rdf.ebi.ac.uk/resource/chembl/molecule/CHEMBL8#acd_most_apka	CHEMBL8 ACD Most Acidic pKa: 6.43
+http://www.ipb-halle.de/ontologydata/record:UF406703	http://purl.obolibrary.org/obo/CHEBI_100241	CIPROFLOXACIN	http://rdf.ebi.ac.uk/resource/chembl/molecule/CHEMBL8#acd_most_bpka	CHEMBL8 ACD Most Basic pKa: 8.68
+http://www.ipb-halle.de/ontologydata/record:UF406703	http://purl.obolibrary.org/obo/CHEBI_100241	CIPROFLOXACIN	http://rdf.ebi.ac.uk/resource/chembl/molecule/CHEMBL8#acd_logp	CHEMBL8 ACD LogP: 1.63
+http://www.ipb-halle.de/ontologydata/record:UF406703	http://purl.obolibrary.org/obo/CHEBI_100241	CIPROFLOXACIN	http://rdf.ebi.ac.uk/resource/chembl/molecule/CHEMBL8#acd_logd	CHEMBL8 ACD LogD: -0.29
+http://www.ipb-halle.de/ontologydata/record:UF406703	http://purl.obolibrary.org/obo/CHEBI_100241	CIPROFLOXACIN	http://rdf.ebi.ac.uk/resource/chembl/molecule/CHEMBL8#molecular_species	CHEMBL8 Molecular Species: ZWITTERION
+http://www.ipb-halle.de/ontologydata/record:UF406703	http://purl.obolibrary.org/obo/CHEBI_100241	CIPROFLOXACIN	http://rdf.ebi.ac.uk/resource/chembl/molecule/CHEMBL8#full_mwt	CHEMBL8 Full Molecular Weight: 331.34
+http://www.ipb-halle.de/ontologydata/record:UF406703	http://purl.obolibrary.org/obo/CHEBI_100241	CIPROFLOXACIN	http://rdf.ebi.ac.uk/resource/chembl/molecule/CHEMBL8#aromatic_rings	CHEMBL8 Aromatic Rings: 1
+http://www.ipb-halle.de/ontologydata/record:UF406703	http://purl.obolibrary.org/obo/CHEBI_100241	CIPROFLOXACIN	http://rdf.ebi.ac.uk/resource/chembl/molecule/CHEMBL8#heavy_atoms	CHEMBL8 Heavy Atoms: 24
+http://www.ipb-halle.de/ontologydata/record:UF406703	http://purl.obolibrary.org/obo/CHEBI_100241	CIPROFLOXACIN	http://rdf.ebi.ac.uk/resource/chembl/molecule/CHEMBL8#num_alerts	CHEMBL8 Structural Alerts: 1
+http://www.ipb-halle.de/ontologydata/record:UF406703	http://purl.obolibrary.org/obo/CHEBI_100241	CIPROFLOXACIN	http://rdf.ebi.ac.uk/resource/chembl/molecule/CHEMBL8#qed_weighted	CHEMBL8 QED Weighted Score: 0.67
+http://www.ipb-halle.de/ontologydata/record:UF406703	http://purl.obolibrary.org/obo/CHEBI_100241	CIPROFLOXACIN	http://rdf.ebi.ac.uk/resource/chembl/molecule/CHEMBL8#full_molformula	CHEMBL8 Molecular Formula: C17H18FN3O3
+http://www.ipb-halle.de/ontologydata/record:UF406703	http://purl.obolibrary.org/obo/CHEBI_100241	CIPROFLOXACIN	http://rdf.ebi.ac.uk/resource/chembl/molecule/CHEMBL8#mw_monoisotopic	CHEMBL8 Monoisotopic Mass: 331.1332
+```
+
 Notes:   
 * this endpoint is very stable
 * the ontology is not changed anymore/very often
