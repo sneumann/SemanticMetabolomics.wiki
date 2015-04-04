@@ -55,7 +55,7 @@ WHERE{
  ?l purl:Synonym ?k.
 }
 ```
-MassBank-Record to chembl
+MassBank record to chembl
 
 ```
 ### Find chembl link of compound within record by using the chebi-
@@ -131,6 +131,7 @@ WHERE{
 }
 ```
 All chembl molecules who have a record in massbank with a peak with mz from 100 to 101
+
 ```
 ##All chembl molecules who have a record in massbank with a peak with ##mz from 100 to 101
 PREFIX purl: <http://purl.obolibrary.org/obo#>
