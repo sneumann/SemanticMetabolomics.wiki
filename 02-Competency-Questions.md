@@ -23,6 +23,7 @@ terms, and a selection of everything that is "located_in" Germany (http://www.eb
 
 
 Select all MassBank records about ChEBI compounds:
+```
     ### All records with respective chebi links
     PREFIX mbco: <http://www.ipb-halle.de/ontology/mbco#>
     SELECT ?r ?l
@@ -33,3 +34,4 @@ Select all MassBank records about ChEBI compounds:
      ?s mbco:identifies ?c.
      ?c mbco:chebi_link ?l.
     }
+```
