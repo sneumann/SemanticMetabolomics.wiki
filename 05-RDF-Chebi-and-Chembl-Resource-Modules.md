@@ -44,7 +44,7 @@ with the properties:
 Whole picture:
 ![](https://raw.githubusercontent.com/sneumann/SemanticMetabolomics/master/docs/substance_big.bmp)
 
-Chemble uses [SIO](https://code.google.com/p/semanticscience/wiki/SIO) to describe attributes of the chemical entities. This means that every attribute is a new class and you have to use the identifiers of SIO to get the information. An example which is a modified version of the first query at [[02 Competency Questions]], is given below.
+Chemble uses [SIO](https://code.google.com/p/semanticscience/wiki/SIO) to describe attributes of the chemical entities. This means that every attribute is a new class and you have to use the identifiers of SIO to get the information. An example which is a modified version of the first query at [[02 Competency Questions]], is given below. The SIO ontology is completely loaded in our virtuoso instance.
 
 
 ```
