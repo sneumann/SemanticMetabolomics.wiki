@@ -1,4 +1,4 @@
-#General dicussion
+#General discussion
 
 At this page we want to discuss to use of service queries and the need of local hosting ontologies.
 On one hand it is wise not to mirror unnecessary copies of semantic web resources. But on the other there are often downtimes and changes in ontologies, which are not maintained directly by ourselves. 
