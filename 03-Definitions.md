@@ -4,8 +4,7 @@ This is the place for the documentation of our own definitions (or existing defi
 ## Massbank and own prefix
 
 Our own prefix will be `http://msbi.ipb-halle.de/rdf/`. 
-It will be used for our own data sets and definitions. Further details will be available soon.
-
+It will be used for our own data sets and definitions. All datasets following this URI are rewritten to a loadstar instance. For example: `http://msbi.ipb-halle.de/rdf/ontologydata/mass_spectrometry_assay:EA029214` is rewritten into and described with the URI `http://msbi.ipb-halle.de/lodestar/describe?uri=http://msbi.ipb-halle.de/rdf/ontologydata/mass_spectrometry_assay:EA029214` .
 ## Chebi and Chembl
 ### Chebi
 
