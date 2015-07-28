@@ -1,6 +1,6 @@
 This page just contains all old notes for documentation purposes.
 
-#Old notes for the [[03 Definitions]] page
+#Old notes of the [[03 Definitions]] page
 
 ##### old bio2rdf notes for using CHEBI
 `http://bio2rdf.org/chebi:$CHEBI_ID`.
@@ -11,7 +11,7 @@ This URI will return all known informations in bio2rdf about this ChebiID in XML
 We will inform bio2rdf about this.
 * We have to convert all URIs if something is changed by ebi or bio2rdf. Maybe identifiers.org should be informed about the problems...It would be more consistent to use them (because they are supposed to be used even by the RDF information/RDF output on bio2rdf.org)
 
-# Old notes for the [[05 RDF Chebi and Chembl Resource Modules]] page
+# Old notes of the [[05 RDF Chebi and Chembl Resource Modules]] page
 ###Chebi
 Downloadable version at http://download.bio2rdf.org/release/3/bioportal/chebi.nq.gz    
 Some kind of documentation/statistics at http://download.bio2rdf.org/release/3/bioportal/bioportal.html   
