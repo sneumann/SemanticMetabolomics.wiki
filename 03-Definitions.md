@@ -12,7 +12,7 @@ Whenever we have to use a URI for chebi we will use:
 `http://purl.obolibrary.org/obo/$CHEBI_ID`
 These URIs are in the Chebi dataset (take a look at the corresponding wiki entry) and they are resolved to the Chebi web interface.
 
-Because of using a dataset provided by EBI directly, we will not use bio2rdf services anymore. But for consistency you can read the old notes about bio2rdf in the Appendix 04.
+Because of using a dataset provided by EBI directly, we will not use bio2rdf services anymore. But for consistency you can read the old notes about bio2rdf in the [[APPENDIX 04  Old Notes]].
 
 ### Chembl
 
