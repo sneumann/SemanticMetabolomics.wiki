@@ -47,7 +47,7 @@ WHERE{
 }
 LIMIT 100
 ```
-Please note that SIO_000008 is the "has_attribute" property in SIO. It is wise to use the faceted browser to look at the chemical compounds, because the label of "SIO_0000008" is resolved to "has_attribute" in it. If you do not want to use the faceted browser, you have to resolve the label by hand in sparqle. A example query will be given later.
+Please note that "SIO_000008" is the "has_attribute" property in SIO. It is wise to use the faceted browser to look at the chemical compounds, because the label of "SIO_0000008" is resolved to "has_attribute" in it. If you do not want to use the faceted browser, you have to resolve the label by hand in sparqle. A example query will be given later.
 Sample output entry:
 ```
 r	l	d	p	pl
