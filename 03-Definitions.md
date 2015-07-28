@@ -4,15 +4,15 @@ This is the place for the documentation of our own definitions (or existing defi
 ## Massbank and own prefix
 
 Our own prefix will be `http://msbi.ipb-halle.de/rdf/`. 
-It will be used for our own data sets and definitions. All datasets following this URI are rewritten to a loadstar instance. For example: `http://msbi.ipb-halle.de/rdf/ontologydata/mass_spectrometry_assay:EA029214` is rewritten into and described with the URI `http://msbi.ipb-halle.de/lodestar/describe?uri=http://msbi.ipb-halle.de/rdf/ontologydata/mass_spectrometry_assay:EA029214` .
+It will be used for our own data sets and definitions. All datasets following this URI are rewritten to a loadstar instance. For example: `http://msbi.ipb-halle.de/rdf/ontologydata/mass_spectrometry_assay:EA029214` is described with the URI `http://msbi.ipb-halle.de/lodestar/describe?uri=http://msbi.ipb-halle.de/rdf/ontologydata/mass_spectrometry_assay:EA029214` .
 ## Chebi and Chembl
 ### Chebi
 
 Whenever we have to use a URI for chebi we will use:
 `http://purl.obolibrary.org/obo/$CHEBI_ID`
-These URIs are in the Chebi dataset (look at the corresponding wiki entry) and they are resolved to the Chebi web interface.
+These URIs are in the Chebi dataset (take a look at the corresponding wiki entry) and they are resolved to the Chebi web interface.
 
-Because of using a dataset directly provided by EBI now, we will not use bio2rdf services anymore. But for consistency you can read the old notes about bio2rdf:
+Because of using a dataset provided by EBI directly, we will not use bio2rdf services anymore. But for consistency you can read the old notes about bio2rdf in the Appendix:
 
 ##### old bio2rdf notes for using CHEBI
 `http://bio2rdf.org/chebi:$CHEBI_ID`.
