@@ -22,7 +22,7 @@ The interesting part for this project is the substance class:
 with the properties:
 ![](https://raw.githubusercontent.com/culpinnis/SemanticMetabolomics/master/docs/protege_chembl.png)
 Whole picture:
-![](https://raw.githubusercontent.com/sneumann/SemanticMetabolomics/master/docs/substance_big.bmp)
+![](https://raw.githubusercontent.com/sneumann/SemanticMetabolomics/master/docs/substance_big.png)
 
 Chembl uses [SIO](https://code.google.com/p/semanticscience/wiki/SIO) to describe attributes of the chemical entities. This means that every attribute is a new class and you have to use the identifiers of SIO to get the information. An example which is a modified version of the 4th query at [[02 Competency Questions]], is given below. The SIO ontology is completely loaded in our virtuoso instance.
 Chembl and Chebi (and in this way also other resources) are connected with `skos:exactMatch`. This is not optimal, but a working solution. You can find a sample query in [[02 Competency Questions]] (the 4th query mentioned before).
