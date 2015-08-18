@@ -22,7 +22,7 @@ terms, and a selection of everything that is "located_in" Germany (http://www.eb
 ***regarding to competency questions***
 
 Select all MassBank records about ChEBI compounds:
-```
+```SQL
 ### All records with respective chebi links
 PREFIX mbco: <http://www.ipb-halle.de/ontology/mbco#>
 SELECT ?r ?l

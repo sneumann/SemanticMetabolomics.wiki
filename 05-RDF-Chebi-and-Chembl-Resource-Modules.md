@@ -27,7 +27,7 @@ Whole picture:
 Chembl uses [SIO](https://code.google.com/p/semanticscience/wiki/SIO) to describe attributes of the chemical entities. This means that every attribute is a new class and you have to use the identifiers of SIO to get the information. An example which is a modified version of the 4th query at [[02 Competency Questions]], is given below. The SIO ontology is completely loaded in our virtuoso instance.
 Chembl and Chebi (and in this way also other resources) are connected with `skos:exactMatch`. This is not optimal, but a working solution. You can find a sample query in [[02 Competency Questions]] (the 4th query mentioned before).
 
-```
+```sparql
 ### Find depictions of all molecules of all records (chembl) and print their attributes
 PREFIX purl: <http://purl.obolibrary.org/obo#>
 PREFIX purldata: <http://purl.obolibrary.org/obo/>
@@ -49,7 +49,7 @@ LIMIT 100
 ```
 Please note that "SIO_000008" is the "has_attribute" property in SIO. It is wise to use the faceted browser to look at the chemical compounds, because the label of "SIO_0000008" is resolved to "has_attribute" in it. If you do not want to use the faceted browser, you have to resolve the label by hand in sparqle. A example query will be given later.
 Sample output entry:
-```
+```sparql
 r	l	d	p	pl
 http://www.ipb-halle.de/ontologydata/record:UF406703	http://purl.obolibrary.org/obo/CHEBI_100241	CIPROFLOXACIN	http://rdf.ebi.ac.uk/resource/chembl/molecule/CHEMBL8#standard_inchi	CHEMBL8 Standard InChi
 http://www.ipb-halle.de/ontologydata/record:UF406703	http://purl.obolibrary.org/obo/CHEBI_100241	CIPROFLOXACIN	http://rdf.ebi.ac.uk/resource/chembl/molecule/CHEMBL8#standard_inchi_key	CHEMBL8 Standard InChi Key: MYSWGUAQZAJSOK-UHFFFAOYSA-N
@@ -92,7 +92,7 @@ To show the complexity of this ontology a example on CHEBI:1000241 (ciprofloaxac
 
 The properties of a molecule in this ontology are directly identified by a predicate. For example `
 http://purl.obolibrary.org/obo#InChIKey` defines the InChIKey. An example query to get all InChIKeys of all molecules of all records could be:
-```
+```sparql
 ### Find depictions of all molecules of all records (chembl), look to their chebi entry and print the InChIkey
 PREFIX purl: <http://purl.obolibrary.org/obo#>
 PREFIX purldata: <http://purl.obolibrary.org/obo/>
@@ -111,7 +111,7 @@ LIMIT 100
 ```
 
 sample output:
-```
+```sparql
 r	l	d
 http://www.ipb-halle.de/ontologydata/record:UF406703	http://purl.obolibrary.org/obo/CHEBI_100241	"InChIKey=MYSWGUAQZAJSOK-UHFFFAOYSA-N"^^<http://www.w3.org/2001/XMLSchema#string>
 http://www.ipb-halle.de/ontologydata/record:EA027612	http://purl.obolibrary.org/obo/CHEBI_100241	"InChIKey=MYSWGUAQZAJSOK-UHFFFAOYSA-N"^^<http://www.w3.org/2001/XMLSchema#string>
