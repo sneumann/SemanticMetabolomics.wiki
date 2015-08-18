@@ -22,7 +22,7 @@ terms, and a selection of everything that is "located_in" Germany (http://www.eb
 ***regarding to competency questions***
 
 Select all MassBank records about ChEBI compounds:
-```SQL
+```sparql
 ### All records with respective chebi links
 PREFIX mbco: <http://www.ipb-halle.de/ontology/mbco#>
 SELECT ?r ?l
@@ -37,7 +37,7 @@ WHERE{
 ***further examples***
 
 Query for synonyms to a compound in a specific record
-```
+```sparql
 ### All synonyms to the chemical entity in the
 ### record with accession EA019908
 ### ?l is in output for control reasons
@@ -57,7 +57,7 @@ WHERE{
 ```
 MassBank record to chembl
 
-```
+```sparql
 ### Find chembl link of compound within record by using the chebi-
 ### connection
 ### Chembl has chebi as skos:exactMatch (questionable, should be an abstraction of that predicate)
@@ -77,7 +77,7 @@ WHERE{
 ```
 Depictions of all molecules of all records (massbank-chembl-chebi)	
 
-```
+```sparql
 ### Find depictions of all molecules of all records (chembl)
 PREFIX purl: <http://purl.obolibrary.org/obo#>
 PREFIX purldata: <http://purl.obolibrary.org/obo/>
@@ -95,7 +95,7 @@ WHERE{
 ```
 Depicts all records that describe the compound with chembl 22 (chembl-chebi-massbank)
 
-```
+```sparql
 ### All records in massbank that have the compound with chembl-Id 22
 PREFIX purl: <http://purl.obolibrary.org/obo#>
 PREFIX purldata: <http://purl.obolibrary.org/obo/>
@@ -115,7 +115,7 @@ WHERE{
 ```
 All herbicides in chebi dataset	
 
-```
+```sparql
 ### All chebi compounds that have role herbicide
 PREFIX purl: <http://purl.obolibrary.org/obo#>
 PREFIX purldata: <http://purl.obolibrary.org/obo/>
@@ -132,7 +132,7 @@ WHERE{
 ```
 All chembl molecules who have a record in massbank with a peak with mz from 100 to 101
 
-```
+```sparql
 ##All chembl molecules who have a record in massbank with a peak with ##mz from 100 to 101
 PREFIX purl: <http://purl.obolibrary.org/obo#>
 PREFIX purldata: <http://purl.obolibrary.org/obo/>
