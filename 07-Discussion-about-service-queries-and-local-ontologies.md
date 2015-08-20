@@ -1,4 +1,4 @@
-####General discussion
+###General discussion
 
 At this page we want to discuss to use of service queries and the need of local hosting ontologies.
 On one hand it is wise not to mirror unnecessary copies of semantic web resources. But on the other there are often downtimes and changes in ontologies, which are not maintained directly by ourselves. 
@@ -24,11 +24,11 @@ This page is maybe useful: http://www.w3.org/TR/sparql11-federated-query/#variab
 
 Because of the different maintainers these (dis)advantages will be explained in corresponding paragraphs at [[05 RDF Chebi and Chembl Resource Modules]].
 
-####How to do SERVICE queries
-#####automatic SERVICE query
+###How to do SERVICE queries
+####automatic SERVICE query
 The sparql interface of virtuoso can do automatic service queries by using the sponger. In the picture below the corresponding menu is shown: 
 ![Sponger selection](https://raw.githubusercontent.com/sneumann/SemanticMetabolomics/master/docs/sponger.png)
-#####manual SERVICE query
+####manual SERVICE query
 
 It is also possible to use service queries directly in SPARQL. You can read the documentation about this at [W3C](http://www.w3.org/2009/sparql/docs/fed/service). 
 
