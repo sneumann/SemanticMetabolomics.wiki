@@ -1,7 +1,7 @@
 For an example of a MassBank record, please look [here](https://github.com/sneumann/SemanticMetabolomics/wiki/APPENDIX-02-MassBank-record-example)
 
 The current state of RDF MassBank:
-![](https://raw.githubusercontent.com/sneumann/SemanticMetabolomics/master/docs/MassBank.jpg) {#fig:The current state of RDF MassBank}
+![{#fig:The current state of RDF MassBank}](https://raw.githubusercontent.com/sneumann/SemanticMetabolomics/master/docs/MassBank.jpg) 
 
 This model is described in RDF in our Git at https://github.com/sneumann/SemanticMetabolomics/blob/master/ontology/mbco.ttl (Terse Triple Language, the turtle RDF syntax). It doesn't contain all possible information described in Massbank records, but the ontology itself is set up so that predicates, classes and literals can easily be added in case the [record specification](http://www.massbank.jp/manuals/MassBankRecord_en.pdf) changes.
 
