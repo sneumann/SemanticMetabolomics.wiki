@@ -1,4 +1,4 @@
-### Chemical Identities
+#### Chemical Identities
 
 This page gives a overview of the possibilities to use Chebi and Chembl in our semantic web approach.
 Both databases are already represented in semantic web resources. You can read the [[07 Discussion about service queries and local ontologies]] to get more information about already represented resources. 
@@ -6,7 +6,7 @@ Both databases are already represented in semantic web resources. You can read t
  
 This page represents a conclusion of the different documentations of Chebi and Chembl, but it is may be necessary to read the original documentations. 
 
-#### Chembl
+##### Chembl
 
 The whole documentation is available at: https://www.ebi.ac.uk/rdf/documentation/chembl   
 The Chembl semantic web resource is hosted and developed by EBI.   
@@ -81,7 +81,7 @@ Notes:
 * this endpoint is very stable
 * the ontology is not changed anymore/very often
 
-#### Chebi
+##### Chebi
 
 We are using the official chebi resource by EBI. Downloadable version at ftp://ftp.ebi.ac.uk/pub/databases/chebi/ontology/ .
 There is no sparql-Endpoint yet, so it is not possible to make some service queries. 
