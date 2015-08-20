@@ -1,6 +1,6 @@
 This is the place for the documentation of our own definitions (or existing definitions used).
 
-**URI**
+***URI***
 ## Massbank and own prefix
 
 Our own prefix will be `http://msbi.ipb-halle.de/rdf/`. 
