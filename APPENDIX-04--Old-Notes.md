@@ -3,7 +3,7 @@ This page just contains all old notes for documentation purposes.
 ###Old notes of the [[03 Definitions]] page
 
 #### old bio2rdf notes for using CHEBI
-http://bio2rdf.org/chebi:$CHEBI_ID
+[http://bio2rdf.org/chebi:$CHEBI_ID](http://bio2rdf.org/chebi:$CHEBI_ID)
 E.g. http://bio2rdf.org/chebi:3374
 This URI will return all known informations in bio2rdf about this ChebiID in XML-RDF, which seems to be very consistent and in the mind of semantic web.
 
