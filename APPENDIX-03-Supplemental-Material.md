@@ -66,3 +66,16 @@ Steps to convert:
 `     git clone https://github.com/sneumann/SemanticMetabolomics.wiki.git`  
 2. run pandoc on all files, e.g. for pdf output:  
 `     pandoc -f markdown_github -t latex -o test.pdf *.md`  
+3. use this simple script to covert the pages into subdocuments which can be included in tex or lyx
+```bash
+#!/bin/bash
+#2015 Chris Ulpinnis
+for f in `ls -1 *.md`;
+
+do
+file=${f%.*}
+echo ${file}
+sed -e 's/sparql/sql/' ${file}.md | sed -e 's|https://raw.githubusercontent.com/sneumann/SemanticMetabolomics/master/||'| pandoc -f markdown_github -t latex --filter pandoc-fignos | sed -e 's/\\\$/\$/' > ${file}.tex
+done
+
+```
