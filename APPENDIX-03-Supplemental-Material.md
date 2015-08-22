@@ -81,6 +81,7 @@ sed -e 's/sparql/sql/' ${file}.md \
 done
 ```
 4. Use this header to build the whole document. It shrink images to the maximal page width and height and uses makros for syntax highlighting (it also includes necessary packages for pandoc latex documents).
+
 ```latex
 \usepackage{ifxetex,ifluatex}
 \usepackage{fixltx2e} % provides \textsubscript
