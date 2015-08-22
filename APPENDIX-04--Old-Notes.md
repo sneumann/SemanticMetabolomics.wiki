@@ -1,8 +1,8 @@
 This page just contains all old notes for documentation purposes.
 
-###Old notes of the [[03 Definitions]] page
+##Old notes of the [[03 Definitions]] page
 
-#### old bio2rdf notes for using CHEBI
+### old bio2rdf notes for using CHEBI
 [http://bio2rdf.org/chebi:$CHEBI_ID](http://bio2rdf.org/chebi:$CHEBI_ID)
 E.g. http://bio2rdf.org/chebi:3374
 This URI will return all known informations in bio2rdf about this ChebiID in XML-RDF, which seems to be very consistent and in the mind of semantic web.
@@ -11,8 +11,8 @@ This URI will return all known informations in bio2rdf about this ChebiID in XML
 We will inform bio2rdf about this.
 * We have to convert all URIs if something is changed by ebi or bio2rdf. Maybe identifiers.org should be informed about the problems...It would be more consistent to use them (because they are supposed to be used even by the RDF information/RDF output on bio2rdf.org)
 
-### Old notes of the [[05 RDF Chebi and Chembl Resource Modules]] page
-####Chebi
+## Old notes of the [[05 RDF Chebi and Chembl Resource Modules]] page
+###Chebi
 Downloadable version at http://download.bio2rdf.org/release/3/bioportal/chebi.nq.gz    
 Some kind of documentation/statistics at http://download.bio2rdf.org/release/3/bioportal/bioportal.html   
 According to the definition at bio2rdf, it is the same definition developed by www.ebi.ac.uk/efo    
@@ -29,7 +29,7 @@ Notes:
     * maybe could be differences between both definitions
 
 
-#### Bioportal Sparql Endpoint
+### Bioportal Sparql Endpoint
 There is a spraql endpoint at http://sparql.bioontology.org , too. 
 Example Query: http://sparql.bioontology.org/?query=SELECT+DISTINCT+%3Fproperty+%3FhasValue+%3FisValueOf%0D%0AWHERE+%7B%0D%0A++%7B+%3Chttp%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FCHEBI_3374%3E+%3Fproperty+%3FhasValue+%7D%0D%0A++UNION%0D%0A++%7B+%3FisValueOf+%3Fproperty+%3Chttp%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FCHEBI_3374%3E+%7D%0D%0A%7D%0D%0ALIMIT+1000&outputformat=browse&kboption=ontologies&csrfmiddlewaretoken=96352b1daaa90830ab88cb1b5c59ca0b   
 But it seems to be very wired to use this. The bio2rdf endpoint is better structured.
