@@ -67,7 +67,7 @@ Steps to convert:
 2. run pandoc on all files, e.g. for pdf output:  
 `     pandoc -f markdown_github -t latex -o test.pdf *.md`  
 3. use this simple script to covert the pages into subdocuments which can be included in tex or lyx
-```bash
+```sh
 #!/bin/bash
 for f in `ls -1 *.md`;
 
