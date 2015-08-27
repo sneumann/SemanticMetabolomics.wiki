@@ -28,10 +28,10 @@ Chembl uses [SIO](https://code.google.com/p/semanticscience/wiki/SIO) to describ
 Chembl and Chebi (and in this way also other resources) are connected with `skos:exactMatch`. This is not optimal, but a working solution. You can find a sample query in [[02 Competency Questions]] (the 4th query mentioned before).
 
 ```sparql
-### Find depictions of all molecules of all records (chembl) and print their attributes
+#-- Find depictions of all molecules of all records (chembl) and print their attributes
 PREFIX purl: <http://purl.obolibrary.org/obo#>
 PREFIX purldata: <http://purl.obolibrary.org/obo/>
-PREFIX mbco: <http://www.ipb-halle.de/ontology/mbco#>
+PREFIX mbco: <http://msbi.ipb-halle.de/rdf/ontology/mbco#>
 PREFIX SIO: <http://semanticscience.org/ontology/sio.owl>
 SELECT ?r ?l ?d ?p ?pl
 WHERE{
@@ -93,10 +93,10 @@ To show the complexity of this ontology a example on CHEBI:1000241 (ciprofloaxac
 The properties of a molecule in this ontology are directly identified by a predicate. For example `
 http://purl.obolibrary.org/obo#InChIKey` defines the InChIKey. An example query to get all InChIKeys of all molecules of all records could be:
 ```sparql
-### Find depictions of all molecules of all records (chembl), look to their chebi entry and print the InChIkey
+#-- Find depictions of all molecules of all records (chembl), look to their chebi entry and print the InChIkey
 PREFIX purl: <http://purl.obolibrary.org/obo#>
 PREFIX purldata: <http://purl.obolibrary.org/obo/>
-PREFIX mbco: <http://www.ipb-halle.de/ontology/mbco#>
+PREFIX mbco: <http://msbi.ipb-halle.de/rdf/ontology/mbco#>
 PREFIX SIO: <http://semanticscience.org/ontology/sio.owl>
 SELECT ?r ?l ?d
 WHERE{

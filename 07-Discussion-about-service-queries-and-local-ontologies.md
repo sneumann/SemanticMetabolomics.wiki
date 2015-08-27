@@ -35,12 +35,12 @@ It is also possible to use service queries directly in SPARQL. You can read the 
 To show the principle, a simple query is shown below (based on an example form [[02 Competency Questions]]). 
 
 ```sparql
-### Find chembl link of compound within record by using the chebi-
-### connection
-### Chembl has chebi as skos:exactMatch (questionable, should be an abstraction of that predicate)
+#-- Find chembl link of compound within record by using the chebi-
+#-- connection
+#-- Chembl has chebi as skos:exactMatch (questionable, should be an abstraction of that predicate)
 PREFIX purl: <http://purl.obolibrary.org/obo#>
 PREFIX purldata: <http://purl.obolibrary.org/obo/>
-PREFIX mbco: <http://www.ipb-halle.de/ontology/mbco#>
+PREFIX mbco: <http://msbi.ipb-halle.de/rdf/ontology/mbco#>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 
 SELECT ?r ?k
