@@ -1,4 +1,4 @@
-##Supplemental material
+#Supplemental material
 
 ###Competency Questions
 We currently have a list of [competency questions](https://github.com/sneumann/SemanticMetabolomics/wiki/Competency-Questions) in this wiki, which are being worked on.
