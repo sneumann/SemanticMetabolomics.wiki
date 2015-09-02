@@ -3,8 +3,11 @@ This resource describes the ISA-files from [metabolights](http://www.ebi.ac.uk/m
 
 ##### Description of ISAtab files
 The ISAtab-file format is a file-format consisting of three basic layers of information:
+
 1. Investigation file: A metadata file that describes the project and/or the context of the experiments in the studies and assays.
+
 2. Study files: A file that describes a specific context of research. Must be assigned to an investigation file.
+
 3. Assay files: Files that describe analytical measurements in context of their assigned study.
 
 Since this project mainly handles mass spectrometry experiments, there is another type of file that isn't described in the ISAtab specifications: .maf(metabolite assignment files) These files contain assay data specific to mass spectrometry experiments.
