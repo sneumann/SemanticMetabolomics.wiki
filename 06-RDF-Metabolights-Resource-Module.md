@@ -10,7 +10,7 @@ The ISAtab-file format is a file-format consisting of three basic layers of info
 
 3. Assay files: Files that describe analytical measurements in context of their assigned study.
 
-Since this project mainly handles mass spectrometry experiments, there is another type of file that isn't described in the ISAtab specifications: .maf(metabolite assignment files) These files contain assay data specific to mass spectrometry experiments.
+Since this project mainly handles mass spectrometry experiments, there is another type of file that isn't described in the base ISAtab specification, but is endorsed by the team behind isatools: .maf(metabolite assignment files) These files contain assay data specific to mass spectrometry experiments. 
 
 A more in-depth explanation of the file format can be found on the isatab site: http://isatab.sourceforge.net/format.html
 
