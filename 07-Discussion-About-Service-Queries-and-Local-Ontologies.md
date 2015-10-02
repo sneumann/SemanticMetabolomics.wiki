@@ -18,7 +18,7 @@ To show the principle, a simple query is shown below (based on an example from [
 ```sparql
 #-- Find chembl link of compound within record by using the chebi-
 #-- connection
-#-- Chembl has chebi as skos:exactMatch (questionable, should be an abstraction of that predicate)
+#-- Chembl has chebi as skos:exactMatch
 PREFIX purl: <http://purl.obolibrary.org/obo#>
 PREFIX purldata: <http://purl.obolibrary.org/obo/>
 PREFIX mbco: <http://msbi.ipb-halle.de/rdf/ontology/mbco#>
