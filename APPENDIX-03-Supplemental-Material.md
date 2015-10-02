@@ -75,13 +75,13 @@ for f in `ls -1 *.md`;
 do
 file=${f%.*}
 echo ${file}
-sed -e 's/sparql/sql/' ${file}.md \
+sed -e 's/\`\`\`sparql/\`\`\`sql/' ${file}.md \
 | sed -e 's|https://raw.githubusercontent.com/sneumann/SemanticMetabolomics/master/||'\
 | pandoc -f markdown_github -t latex --filter pandoc-fignos \
 | sed -e 's/\\\$/\$/' > ${file}.tex
 done
 ```
-4. Use this header to build the whole document. It shrink images to the maximal page width and height and uses makros for syntax highlighting (it also includes necessary packages for pandoc latex documents).
+4. Use this header to build the whole document. It shrinks images to the maximal page width and height and uses makros for syntax highlighting (it also includes necessary packages for pandoc latex documents).
 
 ```latex
 \usepackage{ifxetex,ifluatex}
