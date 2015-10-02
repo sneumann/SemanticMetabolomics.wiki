@@ -31,7 +31,7 @@ The SPARQL interface of virtuoso can do automatic service queries by using the s
 
 It is also possible to use service queries directly in SPARQL. You can read the documentation about this at [W3C](http://www.w3.org/2009/sparql/docs/fed/service). 
 
-To show the principle, a simple query is shown below (based on an example form [[02 Competency Questions]]). 
+To show the principle, a simple query is shown below (based on an example from [[02 Competency Questions]]). 
 
 ```sparql
 #-- Find chembl link of compound within record by using the chebi-
