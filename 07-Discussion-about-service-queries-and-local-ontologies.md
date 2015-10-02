@@ -1,23 +1,22 @@
 ###General discussion
 
-At this page we want to discuss to use of service queries and the need of local hosting ontologies.
+At this page we want to discuss the use of service queries and the need of local hosting ontologies.
 On one hand it is wise not to mirror unnecessary copies of semantic web resources. But on the other there are often downtimes and changes in ontologies, which are not maintained directly by ourselves. 
 
-**But for being consistent, we will host all resources on our own server (because we want to show what could be possible).** Further this seems a good procedure, because it is always possible to make service queries. But with a local hosted resource you need not to do it. So it is possible to use local and service queries at the same time.
+But for being consistent, we will host all resources on our own server (because we want to show what could be possible). Further this seems like a good procedure, because it is always possible to make service queries. But with a local hosted resource you do not need to do it. So it is possible to use local and service queries at the same time.
 
 In the following the advantages of service queries are listed:
 * independence of the design and structure: 
     * if something is changed we do not need to maintain it directly
-    * in the worst case we just have to restructure the query to possibly changed spraql endpoints
-* all maintains is done as a service e.g. updates to the database 
+    * in the worst case we just have to restructure the query to possibly changed SPARQL endpoints
+* all maintenance is done as a service e.g. updates to the database 
 * if wanted, we could reuse the rdf databases and host them as local copy (this is already done in our workflow)  
 
 But there are also some disadvantages:
 * we have to use the given structure
-   * the design of different structures is maybe hard to understand because of different intensions 
-* if a resource is unavailable the whole system will not work without problems
-   * this is a very common and important problem
-* we have to maintain the system if a resource has changed the URI
+   * the design of different structures is maybe hard to understand because of different intentions 
+* if a resource is unavailable, the whole system will not work without problems, this is a very common and important problem
+* we have to adjust the local resource, if an external resource has changed the URI
    * if we would host a mirror, we had consistent URIs and the system availability in our responsibility    
 
 This page is maybe useful: http://www.w3.org/TR/sparql11-federated-query/#variableService
@@ -26,7 +25,7 @@ Because of the different maintainers these (dis)advantages will be explained in 
 
 ###How to do SERVICE queries
 ####automatic SERVICE query
-The sparql interface of virtuoso can do automatic service queries by using the sponger. In the picture below the corresponding menu is shown: 
+The SPARQL interface of virtuoso can do automatic service queries by using the sponger, which is designed to download user-specified data from external resources and cache it. In the picture below the corresponding menu is shown: 
 ![Sponger selection](https://raw.githubusercontent.com/sneumann/SemanticMetabolomics/master/docs/sponger.png)
 ####manual SERVICE query
 

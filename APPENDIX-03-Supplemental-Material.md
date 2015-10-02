@@ -1,7 +1,7 @@
 #Supplemental material
 
 ###Competency Questions
-We currently have a list of [competency questions](https://github.com/sneumann/SemanticMetabolomics/wiki/Competency-Questions) in this wiki, which are being worked on.
+We currently have a list of [competency questions](https://github.com/sneumann/SemanticMetabolomics/wiki/Competency-Questions) in this wiki.
 
 ###Links and Tools
 General:
@@ -43,7 +43,7 @@ Erwin Folmer, Paul Oude Luttighuis and Jos van Hillegersberg: [Do semantic stand
 
   http://stackoverflow.com/questions/18759738/effortless-export-from-github-wiki
 
-We should use a tool named [pandoc](http://johnmacfarlane.net/pandoc/) for this question. Pandoc provides a lot of different text conversions. It is possible to convert github-markdown to:  
+A tool named [pandoc](http://johnmacfarlane.net/pandoc/) exists for answering this question. Pandoc provides a lot of different text conversions. It is possible to convert github-markdown to:  
 
 `    asciidoc, beamer, context, docbook, docx, dokuwiki, dzslides,`
     `epub, epub3, fb2, haddock, html, html5, icml, json, latex, man,`

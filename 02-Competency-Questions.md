@@ -1,4 +1,4 @@
-We have collected a set of competency questions:
+We have collected a set of competency questions and the resulting SPARQL queries
 
 **Current questions**:
 
@@ -12,7 +12,7 @@ We have collected a set of competency questions:
 
 1. Select all compounds from Metabolights, with has_role insecticide (CHEBI:24852)
 
-1. Select all MassBank records for Molecules that interact with Protein/Enzyme X (using e.g. http://stitch.embl.de/ )? Using the Stitch sparql endpoint would allow to connect metabolomics with Proteomics.
+1. Select all MassBank records for Molecules that interact with Protein/Enzyme X (using e.g. http://stitch.embl.de/ )? Using the Stitch SPARQL endpoint would allow to connect metabolomics with Proteomics.
 
 1. Select all MassBank records of stuff measured in e.g. Germany, Europe or Switzerland. This will require annotation of the records with the gazetteer (http://bioportal.bioontology.org/ontologies/GAZ/) ontology
 terms, and a selection of everything that is "located_in" Germany (http://www.ebi.ac.uk/ontology-lookup/browse.do?ontName=GAZ&termId=GAZ:00002646&termName=Germany) or "located_in" Switzerland (http://www.ebi.ac.uk/ontology-lookup/?termId=GAZ%3A00002941). This is very similar to the NCBI taxonomy query for all brassicacae. Swiss queries could cover multiple locations with samples collected from e.g. different cantons.
@@ -60,7 +60,8 @@ MassBank record to chembl
 ```sparql
 #-- Find chembl link of compound within record by using the chebi-
 #-- connection
-#-- Chembl has chebi as skos:exactMatch (questionable, should be an abstraction of that predicate)
+#-- Chembl has chebi as skos:exactMatch 
+#-- (questionable, should be an abstraction of that predicate)
 PREFIX purl: <http://purl.obolibrary.org/obo#>
 PREFIX purldata: <http://purl.obolibrary.org/obo/>
 PREFIX mbco: <http://msbi.ipb-halle.de/rdf/ontology/mbco#>

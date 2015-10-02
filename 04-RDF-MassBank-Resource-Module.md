@@ -1,4 +1,4 @@
-For an example of a MassBank record, please look [here](https://github.com/sneumann/SemanticMetabolomics/wiki/APPENDIX-02-MassBank-record-example)
+For an example of a MassBank record, please look at https://github.com/sneumann/SemanticMetabolomics/wiki/APPENDIX-02-MassBank-record-example
 
 The current state of RDF MassBank:
 ![{#fig:The current state of RDF MassBank}](https://raw.githubusercontent.com/sneumann/SemanticMetabolomics/master/docs/MassBank.jpg) 
@@ -12,7 +12,7 @@ Every record itself is an instantion of the class: `mbco:record`, as every recor
 The next connected class in the ontology is `mbco:mass_spectrometry_assay`, which is connected to `mbco:record` by the predicates `mbco:describes` and the intuitive inversion of it, `mbco:is_described_by`. The assay is intended to describe technical aspects of the experiment and by extension the concept of the experiment itself, that was conducted to produce the information for the record. There currently are predicates (referring to literal strings) to note the ionization mode (mbco:ion_mode) and the ms type (mbco:ms_type). Since the mass spectrometry assay is unique to every experiment (and therefore record), it is identifiable by the record accession. Example: 
 http://msbi.ipb-halle.de/rdf/ontologydata/mass_spectrometry_assay:EA029251
 
-A mass spectrometry assay results in a mass spectrum, so the next predicates `mbco:has_output` and `mbco:is_output_of` are logically a connection to the `mbco:mass_spectrum` class. This class is a necessary internal node (an abstract node that only exists to connect classes) to tie the experimental setup, the compound used for the experiment (`mbco:chemical_entity`) and the data resulting from the experiment (`mbco:peak`) together. Since these 3 things are clearly defined and separated in reality, they should (by W3C recommendation) also be defined as separate classes in the ontology. By the real-world context in which these classes are used, an internal node is the only way to connect these classes while retaining this context in abstract form. A mass spectrum is unique to the experiment, which means that it is identifiable by the record accession.
+A mass spectrometry assay results in a mass spectrum, so the next predicates `mbco:has_output` and `mbco:is_output_of` are logically a connection to the `mbco:mass_spectrum` class. This class is a necessary internal node (an abstract node that only exists to connect classes) to tie the experimental setup, the compound used for the experiment (`mbco:chemical_entity`) and the data resulting from the experiment (`mbco:peak`) together. Since these three things are clearly defined and separated in reality, they should (by W3C recommendation) also be defined as separate classes in the ontology. By the real-world context in which these classes are used, an internal node is the only way to connect these classes while retaining this context in abstract form. A mass spectrum is unique to the experiment, which means that it is identifiable by the record accession.
 Example:
 http://msbi.ipb-halle.de/rdf/ontologydata/mass_spectrum:EA029251
 
@@ -24,7 +24,7 @@ Peaks are identifiable by the record accession number concatenated with the m/z 
 Example:
 http://msbi.ipb-halle.de/rdf/ontologydata/peak:EA029251_185.9521
 
-The chemical compound that was used in the experiment that generated the spectrum is represented by the class `mbco:chemical_entity`. Although storing information about the chemical compound in this ontology might seem superfluous (in light of this being a linked data project) it is necessary, because it is very likely in future cases that there is only limited information present for certain substances, i.e. not enough to identify a substance uniquely. There also already exist cases where very unusual or exotic substances were used in mass spectrometry experiments and these substances weren't present in Chebi at the time. 
+The chemical compound that was used in the experiment that generated the spectrum is represented by the class `mbco:chemical_entity`. Although storing information about the chemical compound in this ontology might seem superfluous (in light of this being a linked data project) it is necessary, because it is very likely in future cases that there is only limited information present for certain substances, i.e. not enough to identify a substance uniquely. There also already exist cases where very unusual substances were used in mass spectrometry experiments and these substances weren't present in Chebi at the time. 
 In its current state, this class contains the possibility to note three literal types of information:
 * the molecular formula of the substance (`mbco:has_formula`)
 * the name of the substance (`mbco:name`) 

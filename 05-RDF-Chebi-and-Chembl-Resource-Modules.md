@@ -4,7 +4,7 @@ This page gives a overview of the possibilities to use Chebi and Chembl in our s
 Both databases are already represented in semantic web resources. You can read the [[07 Discussion about service queries and local ontologies]] to get more information about already represented resources. 
 
  
-This page represents a conclusion of the different documentations of Chebi and Chembl, but it is may be necessary to read the original documentations. 
+This page represents a summary of the different documentations of Chebi and Chembl, but it is may be necessary to read the original documentation. 
 
 ##### Chembl
 
@@ -24,8 +24,8 @@ with the properties:
 Whole picture:
 ![](https://raw.githubusercontent.com/sneumann/SemanticMetabolomics/master/docs/substance_big.png)
 
-Chembl uses [SIO](https://code.google.com/p/semanticscience/wiki/SIO) to describe attributes of the chemical entities. This means that every attribute is a new class and you have to use the identifiers of SIO to get the information. An example which is a modified version of the 4th query at [[02 Competency Questions]], is given below. The SIO ontology is completely loaded in our virtuoso instance.
-Chembl and Chebi (and in this way also other resources) are connected with `skos:exactMatch`. This is not optimal, but a working solution. You can find a sample query in [[02 Competency Questions]] (the 4th query mentioned before).
+Chembl uses the [Semanticscience Integrated Ontology (SIO)](https://code.google.com/p/semanticscience/wiki/SIO) to describe attributes of the chemical entities. This means that every attribute is a new class and you have to use the identifiers of SIO to get the information. An example which is a modified version of the 4th query at [[02 Competency Questions]], is given below. The SIO ontology is completely loaded in our virtuoso instance.
+Chembl and Chebi (and in this way also other resources) are connected with `skos:exactMatch`. This is not optimal, since the predicate exactMatch is meant for more general RDF classes than chemical substances. This predicate should be specified as a special case of exactMatch with [rdfs:subPropertyOf](http://www.w3.org/TR/rdf-schema/#ch_subpropertyof). You can find a sample query in [[02 Competency Questions]] (the 4th query mentioned before).
 
 ```sparql
 #-- Find depictions of all molecules of all records (chembl) and print their attributes
@@ -47,7 +47,7 @@ WHERE{
 }
 LIMIT 100
 ```
-Please note that "SIO_000008" is the "has_attribute" property in SIO. It is wise to use the faceted browser to look at the chemical compounds, because the label of "SIO_0000008" is resolved to "has_attribute" in it. If you do not want to use the faceted browser, you have to resolve the label by hand in sparqle. A example query will be given later.
+Please note that "SIO_000008" is the "has_attribute" property in SIO. It is convenient to use the faceted browser to look at the chemical compounds, because the label of "SIO_0000008" is resolved to "has_attribute". If you do not want to use the faceted browser, you have to resolve the label by hand in SPARQL. A example query will be given later.
 Sample output entry:
 ```sparql
 r	l	d	p	pl
@@ -81,13 +81,12 @@ Notes:
 * this endpoint is very stable
 * the ontology is not changed anymore/very often
 
-##### Chebi
+##### ChEBI
 
-We are using the official chebi resource by EBI. Downloadable version at ftp://ftp.ebi.ac.uk/pub/databases/chebi/ontology/ .
-There is no sparql-Endpoint yet, so it is not possible to make some service queries. 
-The ontology is the same used before (as bio2rdf says - look at the "old notes").
-A visualization of this ontology is not possible due to its size. But you can use tools like OBO-Edit or OWLgred to do so. 
-To show the complexity of this ontology a example on CHEBI:1000241 (ciprofloaxacin) is given below:
+We are using the official ChEBI resource by EBI. Downloadable version at ftp://ftp.ebi.ac.uk/pub/databases/chebi/ontology/ .
+There is no SPARQL-Endpoint yet, so it is not possible to make some service queries. 
+An online visualization of this ontology is not possible due to its size. But you can use tools like OBO-Edit or OWLgred to do so. 
+To show the complexity of this ontology, an example on CHEBI:1000241 (ciprofloaxacin) is given below:
 ![Example chebi_100241](https://raw.githubusercontent.com/sneumann/SemanticMetabolomics/master/docs/chebi_100241.png)
 
 The properties of a molecule in this ontology are directly identified by a predicate. For example `

@@ -18,7 +18,7 @@ Some kind of documentation/statistics at http://download.bio2rdf.org/release/3/b
 According to the definition at bio2rdf, it is the same definition developed by www.ebi.ac.uk/efo    
 ![](https://raw.githubusercontent.com/sneumann/SemanticMetabolomics/master/docs/bio2rdfchebi.png)    
 
-You can figure out the ontology by downloading the lastest obo or owl at [EBI-EFO](http://www.ebi.ac.uk/efo/).Please note that the ontology is very big, so a whole visualization is not possible. In addition you can use the resources at [EBIs OLS](http://www.ebi.ac.uk/ontology-lookup/browse.do?ontName=EFO) or [NCBO](http://purl.bioontology.org/ontology/EFO) and visualize the classes.   
+You can explore the ontology by downloading the lastest obo or owl at [EBI-EFO](http://www.ebi.ac.uk/efo/). Please note that the ontology is very big, so a whole visualization is not possible. In addition you can use the resources at [EBIs OLS](http://www.ebi.ac.uk/ontology-lookup/browse.do?ontName=EFO) or [NCBO](http://purl.bioontology.org/ontology/EFO) and visualize the classes.   
 
 Notes:    
 * There are some differences between the ontology browser, the ontology and the ontology used by bio2rdf. But all in all this is not a big clue. 
@@ -30,7 +30,7 @@ Notes:
 
 
 ### Bioportal Sparql Endpoint
-There is a spraql endpoint at http://sparql.bioontology.org , too. 
+There is a SPARQL endpoint at http://sparql.bioontology.org , too. 
 Example Query: http://sparql.bioontology.org/?query=SELECT+DISTINCT+%3Fproperty+%3FhasValue+%3FisValueOf%0D%0AWHERE+%7B%0D%0A++%7B+%3Chttp%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FCHEBI_3374%3E+%3Fproperty+%3FhasValue+%7D%0D%0A++UNION%0D%0A++%7B+%3FisValueOf+%3Fproperty+%3Chttp%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FCHEBI_3374%3E+%7D%0D%0A%7D%0D%0ALIMIT+1000&outputformat=browse&kboption=ontologies&csrfmiddlewaretoken=96352b1daaa90830ab88cb1b5c59ca0b   
 But it seems to be very wired to use this. The bio2rdf endpoint is better structured.
 

@@ -4,7 +4,7 @@ This is the place for the documentation of our own definitions (or existing defi
 #### Massbank and own prefix
 
 Our own prefix will be http://msbi.ipb-halle.de/rdf/ . 
-It will be used for our own data sets and definitions. All datasets following this URI are rewritten to a loadstar instance. For example: http://msbi.ipb-halle.de/rdf/ontologydata/mass_spectrometry_assay:EA029214 is described with the URI http://msbi.ipb-halle.de/lodestar/describe?uri=http://msbi.ipb-halle.de/rdf/ontologydata/mass_spectrometry_assay:EA029214 .
+It will be used for our own data sets and definitions. All datasets following this URI are rewritten to a lodestar instance. For example: http://msbi.ipb-halle.de/rdf/ontologydata/mass_spectrometry_assay:EA029214 is described with the URI http://msbi.ipb-halle.de/lodestar/describe?uri=http://msbi.ipb-halle.de/rdf/ontologydata/mass_spectrometry_assay:EA029214 .
 #### Chebi and Chembl
 ##### Chebi
 
@@ -18,4 +18,4 @@ Because of using a dataset provided by EBI directly, we will not use bio2rdf ser
 
 For all Chembl IDs we will use: http://rdf.ebi.ac.uk/resource/chembl/molecule/$CHEMBLID .
 E.g.  http://rdf.ebi.ac.uk/resource/chembl/molecule/CHEMBL22 
-This URI will deliver a web page containing all informations (if browsed via web using the about statement) or directly RDF. It seems to possible to use this URI directly for RDF queries on the EBI sparql endpoint.
+This URI will deliver a web page containing all informations (if browsed via web using the about statement) or directly RDF. It seems to be possible to use this URI directly for RDF queries on the EBI SPARQL endpoint.
