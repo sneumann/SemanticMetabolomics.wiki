@@ -1,5 +1,3 @@
-This is the place for the documentation of our own definitions (or existing definitions used).
-
 ###URI
 #### Massbank and own prefix
 
