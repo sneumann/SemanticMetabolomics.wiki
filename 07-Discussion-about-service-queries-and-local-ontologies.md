@@ -1,36 +1,18 @@
-###General discussion
+###General Discussion
 
 At this page we want to discuss the use of service queries and the need of local hosting ontologies.
 On one hand it is wise not to mirror unnecessary copies of semantic web resources. But on the other there are often downtimes and changes in ontologies, which are not maintained directly by ourselves. 
 
 But for being consistent, we will host all resources on our own server (because we want to show what could be possible). Further this seems like a good procedure, because it is always possible to make service queries. But with a local hosted resource you do not need to do it. So it is possible to use local and service queries at the same time.
 
-In the following the advantages of service queries are listed:
-* independence of the design and structure: 
-    * if something is changed we do not need to maintain it directly
-    * in the worst case we just have to restructure the query to possibly changed SPARQL endpoints
-* all maintenance is done as a service e.g. updates to the database 
-* if wanted, we could reuse the rdf databases and host them as local copy (this is already done in our workflow)  
-
-But there are also some disadvantages:
-* we have to use the given structure
-   * the design of different structures is maybe hard to understand because of different intentions 
-* if a resource is unavailable, the whole system will not work without problems, this is a very common and important problem
-* we have to adjust the local resource, if an external resource has changed the URI
-   * if we would host a mirror, we had consistent URIs and the system availability in our responsibility    
-
-This page is maybe useful: http://www.w3.org/TR/sparql11-federated-query/#variableService
-
-Because of the different maintainers these (dis)advantages will be explained in corresponding paragraphs at [[05 RDF Chebi and Chembl Resource Modules]].
-
-###How to do SERVICE queries
-####automatic SERVICE query
+###How to do SERVICE Queries
+Before arguing for or against service querries, the two options of service-quering will be described: atomatic and manual. At the moment a lodestar instance without sponger (and automatic service queries) is used by the project.
+####Automatic SERVICE Query
 The SPARQL interface of virtuoso can do automatic service queries by using the sponger, which is designed to download user-specified data from external resources and cache it. In the picture below the corresponding menu is shown: 
 ![Sponger selection](https://raw.githubusercontent.com/sneumann/SemanticMetabolomics/master/docs/sponger.png)
-####manual SERVICE query
 
+####Manual SERVICE Query
 It is also possible to use service queries directly in SPARQL. You can read the documentation about this at [W3C](http://www.w3.org/2009/sparql/docs/fed/service). 
-
 To show the principle, a simple query is shown below (based on an example from [[02 Competency Questions]]). 
 
 ```sparql
@@ -54,3 +36,24 @@ WHERE{
  ?k skos:exactMatch ?l. }
 }
 ```
+
+###Advantages and Disadvantages of Service Queries
+
+In the following the advantages of service queries are listed:
+* independence of the design and structure: 
+    * if something is changed we do not need to maintain it directly
+    * in the worst case we just have to restructure the query to possibly changed SPARQL endpoints
+* all maintenance is done as a service e.g. updates to the database 
+* if wanted, we could reuse the rdf databases and host them as local copy (this is already done in our workflow)  
+
+But there are also some disadvantages:
+* we have to use the given structure
+   * the design of different structures is maybe hard to understand because of different intentions 
+* if a resource is unavailable, the whole system will not work without problems, this is a very common and important problem
+* we have to adjust the local resource, if an external resource has changed the URI
+   * if we would host a mirror, we had consistent URIs and the system availability in our responsibility    
+
+More information about variable services and the splitting of queries can be found at: http://www.w3.org/TR/sparql11-federated-query/#variableService
+
+Because of the different maintainers these (dis)advantages will be explained in corresponding paragraphs at [[05 RDF Chebi and Chembl Resource Modules]].
+
