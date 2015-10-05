@@ -5,13 +5,13 @@ On one hand it is wise not to mirror unnecessary copies of semantic web resource
 
 But for being consistent, we will host all resources on our own server (because we want to show what could be possible). Further this seems like a good procedure, because it is always possible to make `SERVICE` queries. But with a local hosted resource you do not need to do it. So it is possible to use local and `SERVICE` queries at the same time.
 
-###How to do `SERVICE` queries
+###How to do SERVICE queries
 Before arguing for or against service querries, the two options of `SERVICE`-quering will be described: atomatic and manual. At the moment a lodestar instance without sponger (and automatic `SERVICE` queries) is used by the project.
-####Automatic `SERVICE` Query
+####Automatic SERVICE Query
 The SPARQL interface of virtuoso can do automatic `SERVICE` queries by using the sponger, which is designed to download user-specified data from external resources and cache it. In the picture below the corresponding menu is shown: 
 ![Sponger selection](https://raw.githubusercontent.com/sneumann/SemanticMetabolomics/master/docs/sponger.png)
 
-####Manual `SERVICE` Query
+####Manual SERVICE Query
 It is also possible to use `SERVICE` queries directly in SPARQL. You can read the documentation about this at [W3C](http://www.w3.org/2009/sparql/docs/fed/service). 
 To show the principle, a simple query is shown below (based on an example from [[02 Competency Questions]]). 
 
@@ -37,7 +37,7 @@ WHERE{
 }
 ```
 
-###Advantages and Disadvantages of `SERVICE` Queries
+###Advantages and Disadvantages of SERVICE Queries
 
 In the following the advantages of `SERVICE` queries are listed:
 * independence of the design and structure: 
