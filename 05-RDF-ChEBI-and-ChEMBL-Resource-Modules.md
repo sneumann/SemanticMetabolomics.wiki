@@ -20,7 +20,7 @@ You can view to whole ontology at: [OWLGrEd](http://owlgred.lumii.lv/online_visu
 The interesting part for this project is the substance class:
 ![](https://raw.githubusercontent.com/sneumann/SemanticMetabolomics/master/docs/chembl_substance.png)
 with the properties:
-![](https://raw.githubusercontent.com/sneumann/SemanticMetabolomics/master/docs/protege_ChEMBL.png)
+![](https://raw.githubusercontent.com/sneumann/SemanticMetabolomics/master/docs/protege_chembl.png)
 Whole picture:
 ![](https://raw.githubusercontent.com/sneumann/SemanticMetabolomics/master/docs/substance_big.png)
 
