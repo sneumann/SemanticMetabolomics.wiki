@@ -91,7 +91,7 @@ An online visualization of this ontology is not possible due to its size. But yo
 To show the complexity of this ontology, an example on ChEBI:1000241 (ciprofloaxacin) is given below:
 ![Example ChEBI_100241](https://raw.githubusercontent.com/sneumann/SemanticMetabolomics/master/docs/ChEBI_100241.png)
 
-The properties of a molecule in this ontology are directly identified by a predicate. For example `http://purl.obolibrary.org/obo#InChIKey` defines the InChIKey. An example query to get all InChIKeys of all molecules of all records could be:
+A property of a molecule in this ontology is directly identified by a predicate. For example `http://purl.obolibrary.org/obo#InChIKey` defines the InChIKey. An example query to get all InChIKeys of all molecules of all records could be:
 ```sparql
 #-- Find depictions of all molecules of all records (ChEMBL), look to their ChEBI entry and print the InChIkey
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
