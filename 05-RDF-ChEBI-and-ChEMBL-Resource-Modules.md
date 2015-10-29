@@ -18,7 +18,7 @@ In our queries we will use the cco:substance class to identify molecules. You ca
 ![](https://raw.githubusercontent.com/sneumann/SemanticMetabolomics/master/docs/ChEMBL_18_rdf_summary.png)
 You can view to whole ontology at: [OWLGrEd](http://owlgred.lumii.lv/online_visualization/4ggw)
 The interesting part for this project is the substance class:
-![](https://raw.githubusercontent.com/sneumann/SemanticMetabolomics/master/docs/ChEMBL_substance.png)
+![](https://raw.githubusercontent.com/sneumann/SemanticMetabolomics/master/docs/chembl_substance.png)
 with the properties:
 ![](https://raw.githubusercontent.com/sneumann/SemanticMetabolomics/master/docs/protege_ChEMBL.png)
 Whole picture:
