@@ -102,11 +102,12 @@ We are using the official ChEBI resource by EBI. Downloadable version at ftp://f
 There is no SPARQL-Endpoint yet, so it is not possible to make some service queries. 
 An online visualization of this ontology is not possible due to its size. But you can use tools like OBO-Edit or OWLgred to do so. 
 To show the complexity of this ontology, an example on ChEBI:1000241 (ciprofloaxacin) is given below:
-![Example ChEBI_100241](https://raw.githubusercontent.com/sneumann/SemanticMetabolomics/master/docs/ChEBI_100241.png)
+![Example ChEBI_100241](https://raw.githubusercontent.com/sneumann/SemanticMetabolomics/master/docs/chebi_100241.png)
 
 A property of a molecule in this ontology is directly identified by a predicate. For example `http://purl.obolibrary.org/obo#InChIKey` defines the InChIKey. An example query to get all InChIKeys of all molecules of all records could be:
 ```sparql
-#-- Find depictions of all molecules of all records (ChEMBL), look to their ChEBI entry and print the InChIkey
+#-- Find depictions of all molecules of all records (ChEMBL),
+#-- look to their ChEBI entry and print the InChIkey
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX owl: <http://www.w3.org/2002/07/owl#>
@@ -127,7 +128,7 @@ WHERE{
  ?r mbco:describes ?a.
  ?a mbco:has_output ?s.
  ?s mbco:identifies ?c.
- ?c mbco:ChEBI_link ?l.
+ ?c mbco:chebi_link ?l.
  ?l <http://purl.obolibrary.org/obo#InChIKey> ?d
 }
 LIMIT 10
