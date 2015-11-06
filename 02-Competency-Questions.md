@@ -34,6 +34,37 @@ WHERE{
    ?c mbco:chebi_link ?l.
    }
 ```
+Select all Metabolights studies which mention a metabolite for which there is a MassBank record:
+```sparql
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX dc: <http://purl.org/dc/elements/1.1/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX chembl: <http://rdf.ebi.ac.uk/terms/chembl#>
+PREFIX metabo: <http://msbi.ipb-halle.de/rdf/ontology/metabolights#>
+PREFIX mbco: <http://msbi.ipb-halle.de/rdf/ontology/mbco#>
+
+PREFIX purl: <http://purl.obolibrary.org/obo#>
+PREFIX purldata: <http://purl.obolibrary.org/obo/>
+PREFIX chembl: <http://rdf.ebi.ac.uk/terms/chembl#>
+SELECT DISTINCT ?r ?lab 
+WHERE{ 
+?r a mbco:record. 
+?r mbco:describes ?a. 
+?a mbco:has_output ?s. 
+?s mbco:identifies ?c. 
+?c mbco:chebi_link ?l. 
+?l metabo:is_described_in ?maf. 
+?maf metabo:is_metabolite_assignment_file_of ?ma. 
+?ma metabo:is_assay_of ?st. 
+?st metabo:is_study_of ?in. 
+?in rdfs:label ?lab. 
+}
+```
 ***further examples***
 
 Query for synonyms to a compound in a specific record
