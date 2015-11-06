@@ -78,8 +78,10 @@ r	l	d	p	pl
 
 Please note that `SIO_000008` is the `has_attribute` property in SIO. It is convenient to use the faceted browser or Lodestar to look at the chemical compounds, because the label of `SIO_0000008` is resolved to `has_attribute`. If you do not want to use the faceted browser (or Lodestar), you have to resolve the label by hand in SPARQL with the following query:
 ```sparql
-#-- all necessary prefixes must be included
-#-- Resolve SIO labels to human readable properties
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
 SELECT ?p ?l ?d
 WHERE{
  ?p a owl:ObjectProperty.
@@ -106,8 +108,6 @@ To show the complexity of this ontology, an example on ChEBI:1000241 (ciprofloax
 
 A property of a molecule in this ontology is directly identified by a predicate. For example `http://purl.obolibrary.org/obo#InChIKey` defines the InChIKey. An example query to get all InChIKeys of all molecules of all records could be:
 ```sparql
-#-- Find depictions of all molecules of all records (ChEMBL),
-#-- look to their ChEBI entry and print the InChIkey
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX owl: <http://www.w3.org/2002/07/owl#>
@@ -122,6 +122,8 @@ PREFIX mbco: <http://msbi.ipb-halle.de/rdf/ontology/mbco#>
 PREFIX purl: <http://purl.obolibrary.org/obo#>
 PREFIX purldata: <http://purl.obolibrary.org/obo/>
 PREFIX SIO: <http://semanticscience.org/ontology/sio.owl>
+#-- Find depictions of all molecules of all records (ChEMBL),
+#-- look to their ChEBI entry and print the InChIkey
 SELECT ?r ?l ?d
 WHERE{
  ?r a mbco:record.
