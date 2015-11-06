@@ -17,14 +17,13 @@ It is also possible to use `SERVICE` queries directly in SPARQL. You can read th
 To show the principle, a simple query is shown below (based on an example from [[02 Competency Questions]]). 
 
 ```sparql
-#-- Find chembl link of compound within record by using the chebi-
-#-- connection
-#-- Chembl has chebi as skos:exactMatch
 PREFIX purl: <http://purl.obolibrary.org/obo#>
 PREFIX purldata: <http://purl.obolibrary.org/obo/>
 PREFIX mbco: <http://msbi.ipb-halle.de/rdf/ontology/mbco#>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
-
+#-- Find chembl link of compound within record by using the chebi-
+#-- connection
+#-- Chembl has chebi as skos:exactMatch
 SELECT ?r ?k
 WHERE{
  ?r a mbco:record.
