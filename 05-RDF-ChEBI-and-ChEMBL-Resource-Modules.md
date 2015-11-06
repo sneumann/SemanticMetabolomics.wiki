@@ -100,7 +100,7 @@ Notes:
 
 ##### ChEBI
 
-We are using the official ChEBI resource by EBI. Downloadable version at ftp://ftp.ebi.ac.uk/pub/databases/ChEBI/ontology/ .
+We are using the official ChEBI resource by EBI. Downloadable version at ftp://ftp.ebi.ac.uk/pub/databases/chebi/ontology/ .
 There is no SPARQL-Endpoint yet, so it is not possible to make some service queries. 
 An online visualization of this ontology is not possible due to its size. But you can use tools like OBO-Edit or OWLgred to do so. 
 To show the complexity of this ontology, an example on ChEBI:1000241 (ciprofloaxacin) is given below:
