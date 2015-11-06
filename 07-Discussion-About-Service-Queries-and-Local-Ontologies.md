@@ -1,6 +1,6 @@
 ###General Discussion
 
-At this page we want to discuss the use of `SERVICE` queries and the need of local hosting ontologies.
+At this page we want to discuss the use of `SERVICE` queries and the need of locally hosted ontologies.
 `SERVICE` queries are an important feature of the SPARQL language (or the SPARQL endpoint) which are used to gather information from a remote SPARQL endpoint. In this way it is possible to use the information which is not included in the local endpoint. So `SERVICE` queries are able to build a connection between Semantic Web resources.
 Furthermore it is wise not to mirror unnecessary copies of semantic web resources. But on the other there are often downtimes and changes in ontologies, which are not maintained directly by ourselves. 
 
