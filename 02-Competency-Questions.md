@@ -19,6 +19,8 @@ terms, and a selection of everything that is "located_in" Germany (http://www.eb
 
 **Example SPARQL queries**
 
+The example queries can be executed in the lodestar interface at: http://msbi.ipb-halle.de/lodestar/
+
 ***regarding to competency questions***
 
 Select all MassBank records about ChEBI compounds:
