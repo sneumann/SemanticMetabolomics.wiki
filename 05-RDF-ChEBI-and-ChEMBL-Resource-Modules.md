@@ -28,19 +28,32 @@ ChEMBL uses the [Semanticscience Integrated Ontology (SIO)](https://code.google.
 ChEMBL and ChEBI (and in this way also other resources) are connected with `skos:exactMatch`. This is not optimal, since the predicate `exactMatch is meant for more general RDF classes than chemical substances. This predicate should be specified as a special case of exactMatch with [rdfs:subPropertyOf](http://www.w3.org/TR/rdf-schema/#ch_subpropertyof). You can find a sample query in [[02 Competency Questions]] (the 4th query mentioned before).
 
 ```sparql
-#-- Find depictions of all molecules of all records (ChEMBL)
-#-- and print their attributes
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX dc: <http://purl.org/dc/elements/1.1/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX chembl: <http://rdf.ebi.ac.uk/terms/chembl#>
+PREFIX metabo: <http://msbi.ipb-halle.de/rdf/ontology/metabolights#>
+PREFIX mbco: <http://msbi.ipb-halle.de/rdf/ontology/mbco#>
 PREFIX purl: <http://purl.obolibrary.org/obo#>
 PREFIX purldata: <http://purl.obolibrary.org/obo/>
-PREFIX mbco: <http://msbi.ipb-halle.de/rdf/ontology/mbco#>
+PREFIX chembl: <http://rdf.ebi.ac.uk/terms/chembl#>
+PREFIX purl: <http://purl.obolibrary.org/obo#>
+PREFIX purldata: <http://purl.obolibrary.org/obo/>
 PREFIX SIO: <http://semanticscience.org/ontology/sio.owl>
+#-- Find all properties of all molecules of all records (ChEMBL)
+#-- and print them
 SELECT ?r ?l ?d ?p ?pl
 WHERE{
  ?r a mbco:record.
  ?r mbco:describes ?a.
  ?a mbco:has_output ?s.
  ?s mbco:identifies ?c.
- ?c mbco:ChEBI_link ?l.
+ ?c mbco:chebi_link ?l.
  ?k skos:exactMatch ?l.
  ?k rdfs:label ?d.
  ?k <http://semanticscience.org/resource/SIO_000008> ?p.
