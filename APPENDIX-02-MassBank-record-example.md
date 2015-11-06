@@ -1,6 +1,4 @@
-A typical MassBanc Record instance:
-We have underlined the core elements that our schema currently captures and hence can be queried for.:
-
+A typical MassBank Record instance:
 ```
 ACCESSION: UF005001
 RECORD_TITLE: Diphenylamine; ESI-ITFT; direct injection; MS2; CE: 25; CID; R=60000; [M+H]+
