@@ -10,7 +10,7 @@ This page represents a summary of the different documentations of ChEBI and ChEM
 
 The whole documentation is available at: https://www.ebi.ac.uk/rdf/documentation/ChEMBL   
 The ChEMBL semantic web resource is hosted and developed by EBI.   
-Downloadable Version at ftp://ftp.ebi.ac.uk/pub/databases/ChEMBL/ChEMBL-RDF/   
+Downloadable Version at ftp://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBL-RDF/   
 
 In our queries we will use the cco:substance class to identify molecules. You can look at some sample queries at [[02 Competency Questions]].
  
