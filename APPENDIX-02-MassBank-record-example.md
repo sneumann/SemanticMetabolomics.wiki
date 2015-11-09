@@ -1,4 +1,4 @@
-**A typical MassBank Record instance**
+# A typical MassBank Record instance
 Here we exemplarily show a native MassBank source entry. The core elements that our schema currently captures and hence can be queried for are the following:
 ```
 ACESSION
