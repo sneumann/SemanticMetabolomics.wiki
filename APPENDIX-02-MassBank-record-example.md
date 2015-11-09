@@ -1,10 +1,12 @@
 # A typical MassBank Record instance
 Here we exemplarily show a native MassBank source entry. The core elements that our schema currently captures and hence can be queried for are the following:
 ```
-ACESSION
+ACCESSION
 CH$NAME
 CH$SMILES
-AC$INTRUMENT_TYPE
+AC$INSTRUMENT_TYPE
+AC$MASS_SPECTROMETRY: MS_TYPE
+AC$MASS_SPECTROMETRY: ION_MODE
 PK$PEAK
 ```
 ```
