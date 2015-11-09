@@ -27,20 +27,3 @@ Notes:
 * This endpoint will not work sometimes, because of updates
 * It is possible that the ontology is changed by EBI or bio2rdf
     * maybe could be differences between both definitions
-
-
-### Bioportal Sparql Endpoint
-There is a SPARQL endpoint at http://sparql.bioontology.org , too. 
-Example Query: http://sparql.bioontology.org/?query=SELECT+DISTINCT+%3Fproperty+%3FhasValue+%3FisValueOf%0D%0AWHERE+%7B%0D%0A++%7B+%3Chttp%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FCHEBI_3374%3E+%3Fproperty+%3FhasValue+%7D%0D%0A++UNION%0D%0A++%7B+%3FisValueOf+%3Fproperty+%3Chttp%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FCHEBI_3374%3E+%7D%0D%0A%7D%0D%0ALIMIT+1000&outputformat=browse&kboption=ontologies&csrfmiddlewaretoken=96352b1daaa90830ab88cb1b5c59ca0b   
-But it seems to be very wired to use this. The bio2rdf endpoint is better structured.
-
-OLD: ? Maybe we should put this to a special hint page or somewhat...
-For sample queries and URIs take a look at the our "own definitions" wiki page.
-The Chebi support seems to be a bit wired, we should ask these guys for support.
-The documentation should be available at http://chebi.bio2rdf.org but fails with a 404!
-The RDF interface and their sparql endpoint are in working condition, but their web interface at bio2rdf.org can not resolve chebi ids?
-But I found out that the faced interface at http://chebi.bio2rdf.org/fct/facet.vsp?cmd=text&sid=4 is working without problems, so my conclusion is that something is just wrong configured. 
-At this interface I tested the following: http://chebi.bio2rdf.org/describe/?url=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FCHEBI_28179&sid=4 , which works.
-At this point we have two issues:
- * what is the right URI to handle chebi ressources
- * something at bio2rdf is not working and we should inform them about these problems
