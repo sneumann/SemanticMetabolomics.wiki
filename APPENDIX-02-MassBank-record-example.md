@@ -1,4 +1,11 @@
-A typical MassBank Record instance:
+**A typical MassBank Record instance**
+Here we exemplarily show a native MassBank source entry. The core elements that our schema currently captures and hence can be queried for are the following:
+```
+ACESSION
+CH$NAME
+CH$SMILES
+AC$INTRUMENT_TYPE
+PK$PEAK
 ```
 ACCESSION: UF005001
 RECORD_TITLE: Diphenylamine; ESI-ITFT; direct injection; MS2; CE: 25; CID; R=60000; [M+H]+
