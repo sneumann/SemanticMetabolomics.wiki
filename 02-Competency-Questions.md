@@ -25,8 +25,8 @@ The example queries can be executed in the lodestar interface at: http://msbi.ip
 
 Select all MassBank records about ChEBI compounds:
 ```sparql
-#---- All records with respective chebi links
 PREFIX mbco: <http://msbi.ipb-halle.de/rdf/ontology/mbco#>
+#---- All records with respective chebi links
 SELECT ?r ?l
 WHERE{
    ?r a mbco:record.
@@ -49,7 +49,6 @@ PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 PREFIX chembl: <http://rdf.ebi.ac.uk/terms/chembl#>
 PREFIX metabo: <http://msbi.ipb-halle.de/rdf/ontology/metabolights#>
 PREFIX mbco: <http://msbi.ipb-halle.de/rdf/ontology/mbco#>
-
 PREFIX purl: <http://purl.obolibrary.org/obo#>
 PREFIX purldata: <http://purl.obolibrary.org/obo/>
 PREFIX chembl: <http://rdf.ebi.ac.uk/terms/chembl#>
@@ -71,12 +70,12 @@ WHERE{
 
 Query for synonyms to a compound in a specific record
 ```sparql
-#-- All synonyms to the chemical entity in the
-#-- record with accession EA019908
-#-- ?l is in output for control reasons
 PREFIX purl: <http://purl.obolibrary.org/obo#>
 PREFIX purldata: <http://purl.obolibrary.org/obo/>
 PREFIX mbco: <http://msbi.ipb-halle.de/rdf/ontology/mbco#>
+#-- All synonyms to the chemical entity in the
+#-- record with accession EA019908
+#-- ?l is in output for control reasons
 SELECT ?r ?l ?k
 WHERE{
  ?r a mbco:record.
@@ -91,13 +90,13 @@ WHERE{
 MassBank record to chembl
 
 ```sparql
+PREFIX purl: <http://purl.obolibrary.org/obo#>
+PREFIX purldata: <http://purl.obolibrary.org/obo/>
+PREFIX mbco: <http://msbi.ipb-halle.de/rdf/ontology/mbco#>
 #-- Find chembl link of compound within record by using the chebi-
 #-- connection
 #-- Chembl has chebi as skos:exactMatch 
 #-- (questionable, should be an abstraction of that predicate)
-PREFIX purl: <http://purl.obolibrary.org/obo#>
-PREFIX purldata: <http://purl.obolibrary.org/obo/>
-PREFIX mbco: <http://msbi.ipb-halle.de/rdf/ontology/mbco#>
 SELECT ?r ?k
 WHERE{
  ?r a mbco:record.
@@ -112,7 +111,6 @@ WHERE{
 Depictions of all molecules of all records (massbank-chembl-chebi)	
 
 ```sparql
-#-- Find depictions of all molecules of all records (chembl)
 PREFIX purl: <http://purl.obolibrary.org/obo#>
 PREFIX purldata: <http://purl.obolibrary.org/obo/>
 PREFIX mbco: <http://msbi.ipb-halle.de/rdf/ontology/mbco#>
