@@ -114,6 +114,7 @@ Depictions of all molecules of all records (massbank-chembl-chebi)
 PREFIX purl: <http://purl.obolibrary.org/obo#>
 PREFIX purldata: <http://purl.obolibrary.org/obo/>
 PREFIX mbco: <http://msbi.ipb-halle.de/rdf/ontology/mbco#>
+#-- Find depictions of all molecules of all records (ChEMBL)
 SELECT ?r ?d
 WHERE{
  ?r a mbco:record.
@@ -128,11 +129,11 @@ WHERE{
 Depicts all records that describe the compound with chembl 22 (chembl-chebi-massbank)
 
 ```sparql
-#-- All records in massbank that have the compound with chembl-Id 22
 PREFIX purl: <http://purl.obolibrary.org/obo#>
 PREFIX purldata: <http://purl.obolibrary.org/obo/>
 PREFIX mbco: <http://msbi.ipb-halle.de/rdf/ontology/mbco#>
 PREFIX chembl: <http://rdf.ebi.ac.uk/terms/chembl#>
+#-- All records in massbank that have the compound with chembl-Id 22
 SELECT ?k ?r
 WHERE{
  ?k a chembl:SmallMolecule.
@@ -148,11 +149,11 @@ WHERE{
 All herbicides in chebi dataset	
 
 ```sparql
-#-- All chebi compounds that have role herbicide
 PREFIX purl: <http://purl.obolibrary.org/obo#>
 PREFIX purldata: <http://purl.obolibrary.org/obo/>
 PREFIX mbco: <http://msbi.ipb-halle.de/rdf/ontology/mbco#>
 PREFIX chembl: <http://rdf.ebi.ac.uk/terms/chembl#>
+#-- All chebi compounds that have role herbicide
 SELECT DISTINCT ?l ?n
 WHERE{
  ?l rdfs:subClassOf ?m.
@@ -165,11 +166,11 @@ WHERE{
 All chembl molecules who have a record in massbank with a peak with mz from 100 to 101
 
 ```sparql
-#--All chembl molecules who have a record in massbank with a peak with ##mz from 100 to 101
 PREFIX purl: <http://purl.obolibrary.org/obo#>
 PREFIX purldata: <http://purl.obolibrary.org/obo/>
 PREFIX mbco: <http://msbi.ipb-halle.de/rdf/ontology/mbco#>
 PREFIX chembl: <http://rdf.ebi.ac.uk/terms/chembl#>
+#--All chembl molecules who have a record in massbank with a peak with ##mz from 100 to 101
 SELECT DISTINCT ?chembl ?h
 WHERE{
  #--Find peak with corresponding mz
