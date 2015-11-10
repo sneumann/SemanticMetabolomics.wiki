@@ -7,14 +7,14 @@ It will be used for our own data sets and definitions. All datasets following th
 
 #### ChEBI
 
-Whenever we have to use a URI for chebi we will use:
+Whenever we have to use a URI for ChEBI we will use:
 http://purl.obolibrary.org/obo/$CHEBI_ID
-These URIs are in the Chebi dataset (take a look at the corresponding wiki entry) and they are resolved to the Chebi web interface.
+These URIs are in the ChEBI dataset (take a look at the corresponding wiki entry) and they are resolved to the ChEBI web interface.
 
 Because of using a dataset provided by EBI directly, we will not use bio2rdf services anymore. But for consistency you can read the old notes about bio2rdf in the [[APPENDIX 04  Old Notes]].
 
 #### ChEMBL
 
-For all Chembl IDs we will use: http://rdf.ebi.ac.uk/resource/chembl/molecule/$CHEMBLID .
+For all ChEMBL IDs we will use: http://rdf.ebi.ac.uk/resource/chembl/molecule/$CHEMBLID .
 E.g.  http://rdf.ebi.ac.uk/resource/chembl/molecule/CHEMBL22 
 This URI will deliver a web page containing all informations (if browsed via web using the about statement) or directly RDF. It seems to be possible to use this URI directly for RDF queries on the EBI SPARQL endpoint.
